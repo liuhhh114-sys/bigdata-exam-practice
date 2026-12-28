@@ -134,7 +134,8 @@ function matchesBatch(q, batch, stats) {
   if (batch === "D1") return q.days.includes("D1");
   if (batch === "D2") return q.days.includes("D2");
   if (batch === "D3") return q.days.includes("D3");
-  if (batch === "D3NEW") return q.days.length === 1 && q.days[0] === "D3";
+  if (batch === "D4") return q.days.includes("D4");
+  if (batch === "D4NEW") return q.days.length === 1 && q.days[0] === "D4";
   if (batch === "HOT3") return q.days.length >= 3;
   if (batch === "UNSEEN") return !stats[q.id];
   return true;
@@ -153,9 +154,10 @@ function getFilteredQuestions(topic, batch, type = "ALL") {
 function drawFromPool(pool, count, strategy, stats, wrongMap) {
   if (pool.length <= count) return shuffle(pool);
   if (strategy === "hot") {
-    const primary = shuffle(pool.filter((q) => q.days.length >= 2));
-    const secondary = shuffle(pool.filter((q) => q.days.length < 2));
-    return [...primary, ...secondary].slice(0, count);
+    const tier1 = shuffle(pool.filter((q) => q.days.length >= 3));
+    const tier2 = shuffle(pool.filter((q) => q.days.length === 2));
+    const tier3 = shuffle(pool.filter((q) => q.days.length < 2));
+    return [...tier1, ...tier2, ...tier3].slice(0, count);
   }
   if (strategy === "weak") {
     const wrong = shuffle(pool.filter((q) => wrongMap[q.id]));
@@ -537,7 +539,7 @@ function renderTopShell(contentHtml) {
           <span class="brand-mark">${icon("book", 16)}</span>
           <span>
             <span class="brand-title">大数据技术原理与应用</span>
-            <span class="brand-sub">2026下 · 第 3 版教材核对 255 题</span>
+            <span class="brand-sub">2026下 · 第 3 版教材核对 ${state.questions.length} 题</span>
           </span>
         </button>
 
@@ -605,8 +607,9 @@ function renderHome() {
     { id: "D1", label: "D1" },
     { id: "D2", label: "D2" },
     { id: "D3", label: "D3" },
-    { id: "D3NEW", label: "D3 新增" },
-    { id: "HOT3", label: "3天高频" },
+    { id: "D4", label: "D4" },
+    { id: "D4NEW", label: "D4 新增" },
+    { id: "HOT3", label: "高频必考" },
     { id: "UNSEEN", label: "未做" },
   ];
 
@@ -730,7 +733,7 @@ function renderHome() {
       <div class="exam-launcher">
         <div class="launcher-head">
           <h1 class="launcher-title">全真机考随机组卷</h1>
-          <p class="launcher-desc">按课程机考（CourseGrading）真实题型配比从 255 道教材核对题库中随机抽题；电脑端保留左侧答题卡导航，手机端自动切换单题专注与底部抽屉答题卡。</p>
+          <p class="launcher-desc">按课程机考（CourseGrading）真实题型配比从 ${state.questions.length} 道教材核对题库中随机抽题；电脑端保留左侧答题卡导航，手机端自动切换单题专注与底部抽屉答题卡。</p>
         </div>
 
         <div class="blueprint-strip">
@@ -961,7 +964,12 @@ function renderWorkspaceQuestion(q, globalIdx, displayNum) {
 
   const isFlagged = !!s.flags[q.id];
   const isBookmarked = bookmarks.has(q.id);
-  const daysBadge = q.days.length >= 3 ? `<span class="q-tag is-hot">3天必考</span>` : `<span class="q-tag">${q.days.join(" / ")}</span>`;
+  const daysBadge =
+    q.days.length >= 4
+      ? `<span class="q-tag is-hot">4天全考</span>`
+      : q.days.length >= 3
+        ? `<span class="q-tag is-hot">高频(${q.days.length}天)</span>`
+        : `<span class="q-tag">${q.days.join(" / ")}</span>`;
 
   let bodyInner = "";
 
