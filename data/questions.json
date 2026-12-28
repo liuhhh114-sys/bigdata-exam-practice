@@ -1,0 +1,4342 @@
+{
+  "meta": {
+    "course": "大数据技术原理与应用 (2026下)",
+    "textbook": "《大数据技术原理与应用（第 3 版）》（林子雨 编著）",
+    "batches": [
+      "D1",
+      "D2",
+      "D3"
+    ],
+    "total": 255,
+    "counts": {
+      "single": 98,
+      "fill": 77,
+      "tf": 74,
+      "code": 6
+    },
+    "examBlueprint": {
+      "single": 30,
+      "fill": 15,
+      "tf": 15,
+      "code": 2,
+      "total": 62,
+      "durationMinutes": 90
+    },
+    "topics": [
+      "大数据概述",
+      "Hadoop与YARN",
+      "HDFS",
+      "HBase",
+      "NoSQL与分布式数据库",
+      "MapReduce",
+      "Hive与数据仓库",
+      "数据可视化",
+      "Linux基础"
+    ]
+  },
+  "questions": [
+    {
+      "id": "mc-001",
+      "type": "single",
+      "topic": "Hive与数据仓库",
+      "days": [
+        "D1"
+      ],
+      "stem": "在 Hadoop 项目结构中，HDFS 指的是什么？",
+      "options": [
+        "分布式文件系统",
+        "分布式并行编程模型",
+        "资源管理和调度器",
+        "Hadoop 上的数据仓库"
+      ],
+      "answer": "A",
+      "explanation": "HDFS（Hadoop Distributed File System）是 Hadoop 项目中的分布式文件系统；B 为 MapReduce，C 为 YARN，D 为 Hive。"
+    },
+    {
+      "id": "mc-002",
+      "type": "single",
+      "topic": "HDFS",
+      "days": [
+        "D1",
+        "D2"
+      ],
+      "stem": "分布式文件系统指的是什么？",
+      "options": [
+        "把文件分布存储到多个计算机节点上，成千上万的计算机节点构成计算机集群",
+        "用于在 Hadoop 与传统数据库之间进行数据传递",
+        "一个高可用的，高可靠的，分布式的海量日志采集、聚合和传输的系统",
+        "一种高吞吐量的分布式发布订阅消息系统，可以处理消费者规模的网站中的所有动作流数据"
+      ],
+      "answer": "A",
+      "explanation": "分布式文件系统将文件分散存储在成千上万台计算机节点构成的集群上；B 为 Sqoop，C 为 Flume，D 为 Kafka。"
+    },
+    {
+      "id": "mc-003",
+      "type": "single",
+      "topic": "HDFS",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "下面与 HDFS 类似的框架是（ ）。",
+      "options": [
+        "NTFS",
+        "FAT32",
+        "GFS",
+        "EXT3"
+      ],
+      "answer": "C",
+      "explanation": "HDFS 是 Google 分布式文件系统 GFS（Google File System）的开源实现；其余选项均为单机本地文件系统。"
+    },
+    {
+      "id": "mc-004",
+      "type": "single",
+      "topic": "HDFS",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "下列关于 HDFS 的描述，哪个不正确？",
+      "options": [
+        "HDFS 采用具体的块概念，具有支持大规模文件存储、简化系统设计",
+        "HDFS 采用了主从（Master/Slave）结构模型",
+        "HDFS 采用了冗余数据存储，增强了数据可靠性",
+        "HDFS 还采用了相应的数据存放、数据读取和数据复制策略，来提升系统整体读写响应性能"
+      ],
+      "answer": "A",
+      "explanation": "HDFS 采用的是“抽象”的块概念，而非“具体”的块概念，从而支持大规模文件存储、简化系统设计并便于数据备份。"
+    },
+    {
+      "id": "mc-005",
+      "type": "single",
+      "topic": "HDFS",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "HDFS 要实现以下哪几个目标？除了（ ）。",
+      "options": [
+        "兼容廉价的硬件设备",
+        "流数据读写",
+        "大数据集",
+        "复杂的文件模型"
+      ],
+      "answer": "D",
+      "explanation": "HDFS 面向批处理大数据集，采用“一次写入、多次读取”的简单一致性文件模型，而非复杂的文件模型。"
+    },
+    {
+      "id": "mc-006",
+      "type": "single",
+      "topic": "HDFS",
+      "days": [
+        "D1"
+      ],
+      "stem": "HDFS 采用抽象的块概念可以带来哪些好处，除了（ ）？",
+      "options": [
+        "支持大规模文件存储",
+        "支持小规模文件存储",
+        "适合数据备份",
+        "简化系统设计"
+      ],
+      "answer": "B",
+      "explanation": "HDFS 数据块较大，不适合存储大量小文件；采用抽象块概念的三大好处是支持大规模文件存储、简化系统设计和适合数据备份。"
+    },
+    {
+      "id": "mc-007",
+      "type": "single",
+      "topic": "HDFS",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "下列哪一项不属于 HDFS 采用抽象的块概念带来的好处？",
+      "options": [
+        "支持大规模文件存储",
+        "强大的跨平台兼容性",
+        "简化系统设计",
+        "适合数据备份"
+      ],
+      "answer": "B",
+      "explanation": "跨平台兼容性源于 Java 虚拟机机制，并非 HDFS 抽象块概念直接带来的三大好处之一。"
+    },
+    {
+      "id": "mc-008",
+      "type": "single",
+      "topic": "HDFS",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "在 HDFS 中，默认一个块多大？",
+      "options": [
+        "16MB",
+        "32MB",
+        "64MB",
+        "128MB"
+      ],
+      "answer": "C",
+      "explanation": "按教材第 3 章（P47、P50）原文：“HDFS 也同样采用了块的概念，默认的一个块大小是 64 MB”，故本题选 C（注：Hadoop 2.0 及以上版本实际已提升为 128MB，见下题）。"
+    },
+    {
+      "id": "mc-009",
+      "type": "single",
+      "topic": "HDFS",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "在 Hadoop 2.0 以上版本中，HDFS 中默认一个块多大？（ ）",
+      "options": [
+        "128MB",
+        "32KB",
+        "128KB",
+        "16KB"
+      ],
+      "answer": "A",
+      "explanation": "Hadoop 2.0 及以上版本将 HDFS 默认数据块大小由 64MB 提升至 128MB，以减少 NameNode 元数据开销并提高顺序传输效率。"
+    },
+    {
+      "id": "mc-010",
+      "type": "single",
+      "topic": "HDFS",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "HDFS 的命名空间不包括什么？（ ）",
+      "options": [
+        "文件",
+        "块",
+        "目录",
+        "磁盘"
+      ],
+      "answer": "D",
+      "explanation": "HDFS 命名空间由目录、文件和块（块映射关系）组成，物理磁盘属于底层硬件设备，不属于命名空间范畴。"
+    },
+    {
+      "id": "mc-011",
+      "type": "single",
+      "topic": "HDFS",
+      "days": [
+        "D1",
+        "D2"
+      ],
+      "stem": "HDFS 首先把大数据文件切分成若干个小的数据块，再把这些数据块分别写入不同的节点，这些负责保存文件数据的节点被称为（ ）。",
+      "options": [
+        "NameNode",
+        "DataNode",
+        "SecondaryNameNode",
+        "Block"
+      ],
+      "answer": "B",
+      "explanation": "DataNode（数据节点）负责实际保存切分后的数据块并响应读写请求；NameNode 负责管理元数据。"
+    },
+    {
+      "id": "mc-012",
+      "type": "single",
+      "topic": "HDFS",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "下面哪个程序负责 HDFS 数据存储（ ）。",
+      "options": [
+        "NameNode",
+        "Jbtracker",
+        "Datanode",
+        "SecondaryNameNode"
+      ],
+      "answer": "C",
+      "explanation": "DataNode 负责 HDFS 底层数据块的实际存储与读写；NameNode 负责元数据管理，SecondaryNameNode 辅助合并元数据。"
+    },
+    {
+      "id": "mc-013",
+      "type": "single",
+      "topic": "HDFS",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "数据节点（DataNode）的主要功能包括哪些？除了（ ）。",
+      "options": [
+        "负责数据的存储和读取",
+        "根据客户端或者是名称节点的调度来进行数据的存储和检索",
+        "向名称节点定期发送自己所存储的块的列表",
+        "用来保存名称节点中对 HDFS 元数据信息的备份，并减少名称节点重启的时间"
+      ],
+      "answer": "D",
+      "explanation": "保存 NameNode 元数据备份并缩短重启时间是 SecondaryNameNode 的职责，而非 DataNode 的功能。"
+    },
+    {
+      "id": "mc-014",
+      "type": "single",
+      "topic": "HDFS",
+      "days": [
+        "D1"
+      ],
+      "stem": "以下对名称节点理解不正确的是（ ）。",
+      "options": [
+        "通常用来保存元数据",
+        "名称节点的数据保存在内存中",
+        "名称节点作为中心服务器，负责管理文件系统的命名空间及客户端对文件的访问",
+        "名称节点用来负责具体用户数据的存储"
+      ],
+      "answer": "D",
+      "explanation": "名称节点（NameNode）只负责管理文件系统命名空间与元数据，不负责具体用户数据的存储（由 DataNode 存储）。"
+    },
+    {
+      "id": "mc-015",
+      "type": "single",
+      "topic": "HDFS",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "下面对 SecondaryNameNode 第二名称节点的描述，哪个是错误的？",
+      "options": [
+        "它是用来保存名称节点中对 HDFS 元数据信息的备份，并减少名称节点重启的时间",
+        "SecondaryNameNode 通过 HTTPGET 方式从 NameNode 上获取到 FsImage 和 EditLog 文件，并下载到本地的相应目录下",
+        "SecondaryNameNode 一般是并行运行在多台机器上",
+        "SecondaryNameNode 是 HDFS 架构中的一个组成部分"
+      ],
+      "answer": "C",
+      "explanation": "SecondaryNameNode 通常单独运行在一台独立服务器上，并非“并行运行在多台机器上”。"
+    },
+    {
+      "id": "mc-016",
+      "type": "single",
+      "topic": "HDFS",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "HDFS 数据块多副本存储具备以下优点，除了（ ）。",
+      "options": [
+        "加快数据传输速度",
+        "容易检查数据错误",
+        "保证数据可靠性",
+        "适合多平台上运行"
+      ],
+      "answer": "D",
+      "explanation": "HDFS 多副本存储的优点包括加快数据传输、容易检查数据错误和保证数据可靠性，与“适合多平台运行”无关。"
+    },
+    {
+      "id": "mc-017",
+      "type": "single",
+      "topic": "HDFS",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "关于 HDFS 的文件写入，正确的是（ ）。",
+      "options": [
+        "支持多用户对同一文件的写操作",
+        "用户可以在文件任意位置进行修改",
+        "默认将文件块复制成三份存放",
+        "复制的文件块默认都存在同一机架上"
+      ],
+      "answer": "C",
+      "explanation": "HDFS 默认每个数据块保存 3 个副本且跨机架存放；它不支持多用户并发写同一文件，也不支持在文件任意位置随机修改。"
+    },
+    {
+      "id": "mc-018",
+      "type": "single",
+      "topic": "HDFS",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "Hadoop 系统中关于客户端向 HDFS 文件系统上传文件说法正确的是？",
+      "options": [
+        "客户端的文件数据经过 NameNode 传递给 DataNode",
+        "客户端将文件划分为多个 Block，根据 DataNode 的地址信息，按顺序写入每一个 DataNode 中",
+        "客户端个根据 DataNode 的地址信息，按顺序将整个文件写入每一个，然后由 DataNode 将文件划分为多个 Block",
+        "客户端只上传数据到一个 DataNode，然后由 NataNode，然后由 NameNode 负责 Block 复制"
+      ],
+      "answer": "B",
+      "explanation": "客户端上传文件时先将文件切分为多个 Block，向 NameNode 获取目标 DataNode 列表后，以流水线方式按顺序直接写入各 DataNode。"
+    },
+    {
+      "id": "mc-019",
+      "type": "single",
+      "topic": "HDFS",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "HDFS 无法高效存储大量小文件，想让它能处理好小文件，比较可行的改进策略不包括（ ）。",
+      "options": [
+        "利用 SequenceFile、MapFile、Har 等方式归档小文件",
+        "多 Master 设计",
+        "Block 大小适当调小",
+        "调大 NameNode 内存或将文件系统元数据存到硬盘里"
+      ],
+      "answer": "C",
+      "explanation": "将 Block 调小不仅无法解决海量小文件占用 NameNode 内存的问题，反而会产生更多块和元数据，加剧内存压力。"
+    },
+    {
+      "id": "mc-020",
+      "type": "single",
+      "topic": "MapReduce",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "下列关于 HDFS 为存储 MapReduce 并行切分和处理的数据做的设计，错误的是（ ）。",
+      "options": [
+        "FSDataInputStream 扩展了 DataInputStream 以支持随机读",
+        "为实现细粒度并行，输入分片（Input Split）应该越小越好",
+        "一台机器可能被指派从输入文件的任意位置开始处理一个分片",
+        "输入分片是一种记录的逻辑划分，而 HDFS 数据块是对输入数据的物理分割"
+      ],
+      "answer": "B",
+      "explanation": "输入分片（Input Split）过小会导致 Map 任务数量激增，任务调度与进程启动开销反而超过计算本身，降低整体效率。"
+    },
+    {
+      "id": "mc-021",
+      "type": "single",
+      "topic": "MapReduce",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "下列关于 HDFS Federation 的描述，错误的是？",
+      "options": [
+        "不存在单点故障",
+        "JobTracker“大包大揽”导致任务过重",
+        "容易出现内存溢出（分配资源只考虑 MapReduce 任务数，不考虑 CPU、内存）",
+        "资源划分不合理（强制划分为 slot，包括 Map slot 和 Reduce slot）"
+      ],
+      "answer": "A",
+      "explanation": "HDFS Federation 引入多个独立 NameNode 解决单节点内存扩展瓶颈，但每个 NameNode 仍存在单点故障，需配合 HA 才能消除单点故障。"
+    },
+    {
+      "id": "mc-022",
+      "type": "single",
+      "topic": "HBase",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "下列选项中，哪个属于列式存储数据库？",
+      "options": [
+        "MongoDB",
+        "Redis",
+        "Neo4j",
+        "Hbase"
+      ],
+      "answer": "D",
+      "explanation": "HBase 是典型的列式（列族）存储数据库；MongoDB 为文档数据库，Redis 为键值数据库，Neo4j 为图数据库。"
+    },
+    {
+      "id": "mc-023",
+      "type": "single",
+      "topic": "HBase",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "下列关于列族数据库的描述，哪一项是错误的？",
+      "options": [
+        "查找速度慢，可扩展性差",
+        "功能较少，大都不支持强事务一致性",
+        "容易进行分布式扩展",
+        "复杂性低"
+      ],
+      "answer": "A",
+      "explanation": "列族数据库查找速度快、具备极强的水平可扩展性；选项 A 表述正好相反。"
+    },
+    {
+      "id": "mc-024",
+      "type": "single",
+      "topic": "HBase",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "HBase 的实现不包括哪个功能组件？（ ）",
+      "options": [
+        "计算机集群",
+        "库函数：链接到每个客户端",
+        "一个 Master 主服务器",
+        "许多个 Region 服务器"
+      ],
+      "answer": "A",
+      "explanation": "HBase 的三大核心实现组件为客户端库函数、一个 Master 主服务器和多个 Region 服务器，选项 A“计算机集群”不属于其软件功能组件。"
+    },
+    {
+      "id": "mc-025",
+      "type": "single",
+      "topic": "HBase",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "HBase 系统基本架构中主服务器 Master 的作用是（ ）？",
+      "options": [
+        "包含访问 HBase 的接口，同时在缓存中维护着已经访问过的 Region 位置信息，用来加快后续数据访问过程",
+        "可以帮助选举出一个 Master 作为集群的总管，并保证在任何时刻总有唯一一个 Master 在运行",
+        "主要负责表和 Region 的管理工作",
+        "是 HBase 中最核心的模块，负责维护分配给自己的 Region，并响应用户的读写请求"
+      ],
+      "answer": "C",
+      "explanation": "Master 主服务器主要负责表和 Region 的管理工作（如建表删表、Region 分配与负载均衡）；A 为客户端，B 为 ZooKeeper，D 为 RegionServer。"
+    },
+    {
+      "id": "mc-026",
+      "type": "single",
+      "topic": "HBase",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "Hbase 的三层结构的顺序是（ ）。",
+      "options": [
+        "MEATA.表，Zookeeper文件，-ROOT-表",
+        "Zookeeper文件，-ROOT-表，.MEATA.表",
+        "ROOT-表，Zookeeper文件，.MEATA.表",
+        "Zookeeper文件，.MEATA.表，-ROOT-表"
+      ],
+      "answer": "B",
+      "explanation": "HBase 三层寻址顺序为：ZooKeeper 文件 → -ROOT- 表 → .META. 表 → 用户数据表 Region。"
+    },
+    {
+      "id": "mc-027",
+      "type": "single",
+      "topic": "HBase",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "关于 HBase 的三层结构中各层次的名称和作用的说法，哪个是错误的？",
+      "options": [
+        "Zookeeper 文件记录了用户数据表的 Region 位置信息",
+        "-ROOT-表记录了 .META. 表的 Region 位置信息",
+        ".META. 表保存了 HBase 中所有用户数据表的 Region 位置信息",
+        "Zookeeper 文件记录了 -ROOT- 表的位置信息"
+      ],
+      "answer": "A",
+      "explanation": "ZooKeeper 文件记录的是 -ROOT- 表的位置信息，而非直接记录用户数据表的 Region 位置信息。"
+    },
+    {
+      "id": "mc-028",
+      "type": "single",
+      "topic": "HBase",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "下面关于 Region 的说法，哪个是错误的？（ ）",
+      "options": [
+        "同一个 Region 不会被分拆到多个 Region 服务器",
+        "为了加快访问速度，.META. 表的全部 Region 都会被保存在内存中",
+        "一个 -ROOT- 表可以有多个 Region",
+        "为了加速寻址，客户端会缓存位置信息，同时，需要解决缓存失效问题"
+      ],
+      "answer": "C",
+      "explanation": "-ROOT- 表永远只有一个 Region，不会被分裂，以保证客户端最多经过三层跳转即可完成寻址。"
+    },
+    {
+      "id": "mc-029",
+      "type": "single",
+      "topic": "HBase",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "关于 Hbase 的 Region 分裂流程 split 的描述不正确的是？",
+      "options": [
+        "Split 过程中并没有真正的将文件分开，仅仅是创建了引用文件",
+        "Split 为了减少 region 中数据大小，从而将一个 region 分裂成两个 region",
+        "Split 过程中该表会暂停服务",
+        "Split 过程中被分裂的 region 会暂停服务"
+      ],
+      "answer": "C",
+      "explanation": "Region 分裂（Split）仅会使被分裂的单个 Region 短暂暂停服务，不会导致整张表暂停服务。"
+    },
+    {
+      "id": "mc-030",
+      "type": "single",
+      "topic": "HBase",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "在 HBase 中，关于数据操作的描述，下列哪一项是错误的？",
+      "options": [
+        "HBase 采用了更加简单的数据模型，它把数据存储为未经解释的字符串",
+        "HBase 操作存在复杂的表与表之间的关系",
+        "HBase 操作只有简单的插入、查询、删除、清空等",
+        "HBase 在设计上就避免了复杂的表和表之间的关系"
+      ],
+      "answer": "B",
+      "explanation": "HBase 是非关系型数据库，不存在复杂的表与表之间的关联（Join）操作，仅提供简单的增删改查和扫描操作。"
+    },
+    {
+      "id": "mc-031",
+      "type": "single",
+      "topic": "HBase",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "在 HBase Shell 操作中，选择以下哪个命令用于删除整行操作（ ）。",
+      "options": [
+        "delete from 'users','xiaoming'",
+        "delete table from 'xiaoming'",
+        "deleteall 'users','xiaoming'",
+        "deleteall 'xiaoming'"
+      ],
+      "answer": "C",
+      "explanation": "HBase Shell 中删除整行数据的标准命令格式为 `deleteall '表名','行键'`，故为 `deleteall 'users','xiaoming'`。"
+    },
+    {
+      "id": "mc-032",
+      "type": "single",
+      "topic": "HBase",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "对于 HBase 系统的使用场景，以下说法不正确的是（ ）。",
+      "options": [
+        "需对数据进行随机读操作或者随机写操作",
+        "大数据量并发操作",
+        "需要进行多表联合查询",
+        "读写访问均是非常简单的操作"
+      ],
+      "answer": "C",
+      "explanation": "HBase 适合海量数据的简单随机读写与高并发场景，但不支持复杂的多表联合查询（Join）。"
+    },
+    {
+      "id": "mc-033",
+      "type": "single",
+      "topic": "HBase",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "Hadoop 的 HBase 不适合哪些数据类型的应用场景？",
+      "options": [
+        "大文件应用场景",
+        "海量数据应用场景",
+        "高吞吐率应用场景",
+        "半结构化数据应用场景"
+      ],
+      "answer": "A",
+      "explanation": "HBase 面向结构化/半结构化稀疏表，不适合直接存储超大二进制文件（大文件更适合直接存于 HDFS）。"
+    },
+    {
+      "id": "mc-034",
+      "type": "single",
+      "topic": "数据可视化",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "下列哪个不属于可视化工具？",
+      "options": [
+        "Google Chart API",
+        "D3",
+        "Visual.ly",
+        "Spark"
+      ],
+      "answer": "D",
+      "explanation": "Spark 是分布式内存计算框架，不属于数据可视化工具；Google Chart API、D3、Visual.ly 均为常见可视化工具。"
+    },
+    {
+      "id": "mc-035",
+      "type": "single",
+      "topic": "数据可视化",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "下列关于数据可视化的描述，哪个是错误的？",
+      "options": [
+        "数据可视化是指将大型数据集中的数据以图形图像形式表示",
+        "利用数据分析和开发工具发现其中未知信息的处理过程",
+        "数据可视化技术的基本思想是将数据库中每一个数据项作为单个图元素表示",
+        "将数据的各个属性值以一维数据的形式表示"
+      ],
+      "answer": "D",
+      "explanation": "数据可视化技术是将数据的各个属性值以“多维数据”的形式表示，而非仅限于“一维数据”。"
+    },
+    {
+      "id": "mc-036",
+      "type": "single",
+      "topic": "Hadoop与YARN",
+      "days": [
+        "D1",
+        "D2"
+      ],
+      "stem": "Hadoop 的两大核心是（ ）。",
+      "options": [
+        "GFS 和 MapReduce",
+        "MapReduce 和 HBase",
+        "HDFS 和 HBase",
+        "HDFS 和 MapReduce"
+      ],
+      "answer": "D",
+      "explanation": "Hadoop 的两大核心组件是分布式文件系统 HDFS 和分布式计算框架 MapReduce。"
+    },
+    {
+      "id": "mc-037",
+      "type": "single",
+      "topic": "Hadoop与YARN",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "下面哪一项不是 Hadoop 的特性？",
+      "options": [
+        "只支持少数几种编程语言",
+        "可扩展性高",
+        "成本低",
+        "能在 linux 上运行"
+      ],
+      "answer": "A",
+      "explanation": "Hadoop 不仅支持 Java，还可通过 Hadoop Streaming 支持 Python、C++ 等多种编程语言，并非“只支持少数几种编程语言”。"
+    },
+    {
+      "id": "mc-038",
+      "type": "single",
+      "topic": "Hadoop与YARN",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "下列哪个不属于 Hadoop 的特性？",
+      "options": [
+        "成本高",
+        "高可靠性",
+        "高容错性",
+        "运行在 Linux 平台上"
+      ],
+      "answer": "A",
+      "explanation": "Hadoop 运行在普通廉价商用服务器集群上，显著特点是“成本低”而非“成本高”。"
+    },
+    {
+      "id": "mc-039",
+      "type": "single",
+      "topic": "Hive与数据仓库",
+      "days": [
+        "D1",
+        "D2"
+      ],
+      "stem": "下列哪个不是 Hadoop 在企业中的应用架构？",
+      "options": [
+        "大数据层",
+        "访问层",
+        "网络层",
+        "数据源层"
+      ],
+      "answer": "C",
+      "explanation": "Hadoop 在企业中的典型应用架构包括数据源层、大数据层和访问层，不包含“网络层”。"
+    },
+    {
+      "id": "mc-040",
+      "type": "single",
+      "topic": "Hadoop与YARN",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "下列哪一个不属于 Hadoop 的大数据层的功能？",
+      "options": [
+        "BI 分析",
+        "离线分析",
+        "实时查询",
+        "数据挖掘"
+      ],
+      "answer": "A",
+      "explanation": "Hadoop 大数据层主要承担离线分析、实时查询和数据挖掘等功能，BI 分析通常位于上层应用/访问层。"
+    },
+    {
+      "id": "mc-041",
+      "type": "single",
+      "topic": "Hadoop与YARN",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "下列哪个不属于 YARN 体系结构中 ApplicationMaster 的功能？",
+      "options": [
+        "任务调度、监控与容错",
+        "为应用程序申请资源",
+        "将申请的资源分配给内部任务",
+        "处理来自 ResourceManger 的命令"
+      ],
+      "answer": "D",
+      "explanation": "处理来自 ResourceManager 的命令是 NodeManager 的职责，ApplicationMaster 负责为单个应用申请资源、内部任务调度及容错监控。"
+    },
+    {
+      "id": "mc-042",
+      "type": "single",
+      "topic": "NoSQL与分布式数据库",
+      "days": [
+        "D1",
+        "D2"
+      ],
+      "stem": "每种大数据产品都有特定的应用场景，以下哪个产品是用于图计算的？",
+      "options": [
+        "Flume",
+        "Pregel",
+        "Storm",
+        "Cassandra"
+      ],
+      "answer": "B",
+      "explanation": "Google Pregel 是专门面向大规模图计算的分布式系统；Flume 用于日志采集，Storm 用于流计算，Cassandra 为 NoSQL 数据库。"
+    },
+    {
+      "id": "mc-043",
+      "type": "single",
+      "topic": "大数据概述",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "规模巨大且复杂，用现有的数据处理工具难以获取、整理、管理以及处理的数据，这指的是（ ）。",
+      "options": [
+        "富数据",
+        "贫数据",
+        "繁数据",
+        "大数据"
+      ],
+      "answer": "D",
+      "explanation": "该表述为维基百科及教材中对“大数据（Big Data）”的经典定义。"
+    },
+    {
+      "id": "mc-044",
+      "type": "single",
+      "topic": "大数据概述",
+      "days": [
+        "D1",
+        "D3"
+      ],
+      "stem": "大数据正快速发展为对数量巨大、来源分散、格式多样的数据进行采集、存储和关联分析，从中发现新知识、创造新价值、提升新能力的（ ）。",
+      "options": [
+        "新一代信息技术",
+        "新一代服务业态",
+        "新一代技术平台",
+        "新一代信息技术和服务业态"
+      ],
+      "answer": "D",
+      "explanation": "国务院《促进大数据发展行动纲要》明确指出，大数据正快速发展为“新一代信息技术和服务业态”。"
+    },
+    {
+      "id": "mc-045",
+      "type": "single",
+      "topic": "大数据概述",
+      "days": [
+        "D1",
+        "D2"
+      ],
+      "stem": "大数据的最显著特征是（ ）。",
+      "options": [
+        "数据规模大",
+        "数据类型多样",
+        "数据处理速度快",
+        "数据价值密度高"
+      ],
+      "answer": "A",
+      "explanation": "大数据的 4V 特征中，最直观、最显著的基础特征是数据规模大（Volume）；注意 D 应为价值密度低。"
+    },
+    {
+      "id": "mc-046",
+      "type": "single",
+      "topic": "大数据概述",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "下列关于舍恩伯格对大数据特点的说法中，错误的是（ ）。",
+      "options": [
+        "数据规模大",
+        "数据类型多样",
+        "数据处理速度快",
+        "数据价值密度高"
+      ],
+      "answer": "D",
+      "explanation": "舍恩伯格及业界公认的大数据特点是数据价值密度“低”，而非“高”。"
+    },
+    {
+      "id": "mc-047",
+      "type": "single",
+      "topic": "大数据概述",
+      "days": [
+        "D1",
+        "D3"
+      ],
+      "stem": "大数据的核心就是（ ）。",
+      "options": [
+        "告知与许可",
+        "预测",
+        "匿名化",
+        "规模化"
+      ],
+      "answer": "B",
+      "explanation": "维克托·迈尔-舍恩伯格在《大数据时代》中提出，大数据的核心就是“预测”。"
+    },
+    {
+      "id": "mc-048",
+      "type": "single",
+      "topic": "大数据概述",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "大数据不是要教机器人像人一样思考。相反，它是（ ）。",
+      "options": [
+        "把数学算法运用到海量的数据上来预测事情发生的可能性",
+        "被视为人工智能的一部",
+        "被视为一种机器学习",
+        "预测与惩罚"
+      ],
+      "answer": "A",
+      "explanation": "《大数据时代》原话：大数据不是要教机器像人一样思考，相反，它是把数学算法运用到海量数据上来预测事情发生的可能性。"
+    },
+    {
+      "id": "mc-049",
+      "type": "single",
+      "topic": "大数据概述",
+      "days": [
+        "D1",
+        "D3"
+      ],
+      "stem": "大数据技术的战略意义不在于掌握庞大的数据信息，而在于对这些含有意义的数据进行（ ）。",
+      "options": [
+        "数据信息",
+        "专业化处理",
+        "速度处理",
+        "内容处理"
+      ],
+      "answer": "B",
+      "explanation": "大数据技术的战略意义不在于掌握庞大的数据信息，而在于对这些有意义的数据进行“专业化处理”（即加工增值）。"
+    },
+    {
+      "id": "mc-050",
+      "type": "single",
+      "topic": "大数据概述",
+      "days": [
+        "D1",
+        "D2"
+      ],
+      "stem": "大数据时代，数据使用的关键是（ ）。",
+      "options": [
+        "数据收集",
+        "数据存储",
+        "数据分析",
+        "数据再利用"
+      ],
+      "answer": "D",
+      "explanation": "《大数据时代》指出，数据价值不仅在于初次使用，更在于多次挖掘与跨界融合，因此数据使用的关键是“数据再利用”。"
+    },
+    {
+      "id": "mc-051",
+      "type": "single",
+      "topic": "大数据概述",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "一切皆可试，大数据分析的效果好坏，可能通过模拟仿真或者实际运行来验证，这体现大数据思维中的（ ）。",
+      "options": [
+        "定量思维",
+        "相关思维",
+        "因果思维",
+        "实验思维"
+      ],
+      "answer": "D",
+      "explanation": "通过模拟仿真或实际运行反复试错验证分析效果，体现了大数据思维中的“实验思维”。"
+    },
+    {
+      "id": "mc-052",
+      "type": "single",
+      "topic": "大数据概述",
+      "days": [
+        "D1",
+        "D3"
+      ],
+      "stem": "支撑大数据业务的基础是（ ）。",
+      "options": [
+        "数据科学",
+        "数据应用",
+        "数据硬件",
+        "数据人才"
+      ],
+      "answer": "A",
+      "explanation": "数据科学为大数据业务提供理论、算法与方法论支撑，是支撑大数据业务的基础。"
+    },
+    {
+      "id": "mc-053",
+      "type": "single",
+      "topic": "大数据概述",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "大数据产业指什么？",
+      "options": [
+        "一切与支撑大数据组织管理和价值发现相关的企业经济活动的集合",
+        "提供智能交通、智慧医疗、智能物流、智能电网等行业应用的企业",
+        "提供数据分享平台、数据分析平台、数据租售平台等服务的企业",
+        "提供分布式计算、数据挖掘、统计分析等服务的各类企业"
+      ],
+      "answer": "A",
+      "explanation": "大数据产业广义上指一切与支撑大数据组织管理和价值发现相关的企业经济活动的集合；B、C、D 仅涵盖其中某一细分环节。"
+    },
+    {
+      "id": "mc-054",
+      "type": "single",
+      "topic": "大数据概述",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "下列哪项不属于大数据的发展历程？",
+      "options": [
+        "成熟期",
+        "萌芽期",
+        "大规模应用期",
+        "迷茫期"
+      ],
+      "answer": "D",
+      "explanation": "教材将大数据的发展历程划分为萌芽期、成熟期和大规模应用期三个阶段，不包括“迷茫期”。"
+    },
+    {
+      "id": "mc-055",
+      "type": "single",
+      "topic": "MapReduce",
+      "days": [
+        "D1",
+        "D2"
+      ],
+      "stem": "当前大数据技术的基础是由（ ）首先提出的。",
+      "options": [
+        "微软",
+        "百度",
+        "谷歌",
+        "阿里巴巴"
+      ],
+      "answer": "C",
+      "explanation": "谷歌（Google）发表的 GFS、MapReduce 和 Bigtable 三篇论文奠定了现代大数据技术的核心基础。"
+    },
+    {
+      "id": "mc-056",
+      "type": "single",
+      "topic": "大数据概述",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "第一个将大数据上升为国家战略的国家是（ ）。",
+      "options": [
+        "中国",
+        "美国",
+        "英国",
+        "法国"
+      ],
+      "answer": "B",
+      "explanation": "美国政府于 2012 年 3 月率先发布《大数据研究和发展倡议》，成为第一个将大数据上升为国家战略的国家。"
+    },
+    {
+      "id": "mc-057",
+      "type": "single",
+      "topic": "大数据概述",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "第一次信息化浪潮主要解决什么问题？",
+      "options": [
+        "信息传输",
+        "信息处理",
+        "信息爆炸",
+        "信息转换"
+      ],
+      "answer": "B",
+      "explanation": "第一次信息化浪潮以个人计算机普及为标志，主要解决“信息处理”问题；第二次解决信息传输，第三次解决信息爆炸。"
+    },
+    {
+      "id": "mc-058",
+      "type": "single",
+      "topic": "大数据概述",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "人与人之间沟通信息、传递信息的技术，这指的是（ ）。",
+      "options": [
+        "感测技术",
+        "微电子技术",
+        "计算机技术",
+        "通信技术"
+      ],
+      "answer": "D",
+      "explanation": "通信技术用于实现人与人、设备与设备之间的信息传递与沟通；感测技术负责采集，计算机技术负责处理。"
+    },
+    {
+      "id": "mc-059",
+      "type": "single",
+      "topic": "大数据概述",
+      "days": [
+        "D1"
+      ],
+      "stem": "智能健康手环的应用开发，体现了（ ）的数据采集技术的应用。",
+      "options": [
+        "统计报表",
+        "网络爬虫",
+        "API接口",
+        "传感器"
+      ],
+      "answer": "D",
+      "explanation": "智能健康手环通过内置加速度计、心率光电传感器等硬件实时采集生理与运动数据，属于传感器数据采集技术。"
+    },
+    {
+      "id": "mc-060",
+      "type": "single",
+      "topic": "大数据概述",
+      "days": [
+        "D1",
+        "D2"
+      ],
+      "stem": "云计算的典型服务模式不包括（ ）。",
+      "options": [
+        "SaaS",
+        "IaaS",
+        "MaaS",
+        "PaaS"
+      ],
+      "answer": "C",
+      "explanation": "云计算的三大典型服务模式为 IaaS（基础设施即服务）、PaaS（平台即服务）和 SaaS（软件即服务），不包括 MaaS。"
+    },
+    {
+      "id": "mc-061",
+      "type": "single",
+      "topic": "大数据概述",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "下列论据中，能够支撑“大数据无所不能”的观点的是（ ）。",
+      "options": [
+        "互联网金融打破了传统的观念和行为",
+        "大数据存在泡沫",
+        "大数据具有非常高的成本",
+        "个人隐私泄露与信息安全担忧"
+      ],
+      "answer": "A",
+      "explanation": "互联网金融打破传统观念与行为是大数据赋能行业的正面案例；B、C、D 均为大数据局限性或风险的论据。"
+    },
+    {
+      "id": "mc-062",
+      "type": "single",
+      "topic": "大数据概述",
+      "days": [
+        "D1",
+        "D3"
+      ],
+      "stem": "关于数据创新，下列说法正确的是（ ）。",
+      "options": [
+        "多个数据集的总和价值等于单个数据集价值相加",
+        "由于数据的再利用，数据应该永久保存下去",
+        "相同数据多次用于相同或类似用途，其有效性会降低",
+        "数据只有开放价值才能得到真正释放。"
+      ],
+      "answer": "D",
+      "explanation": "数据只有在开放共享与流动中才能真正释放价值；多源融合总价值大于单集相加（A错），数据有时效成本不应无条件永久保存（B错），重复利用不会损耗数据本身（C错）。"
+    },
+    {
+      "id": "mc-063",
+      "type": "single",
+      "topic": "大数据概述",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "在大数据时代，下列说法正确的是（ ）。",
+      "options": [
+        "收集数据很简单",
+        "数据是最核心的部分",
+        "对数据的分析技术和技能是最重要的",
+        "数据非常重要，一定要很好的保护起来，防止泄露"
+      ],
+      "answer": "B",
+      "explanation": "在大数据时代，数据本身是最核心的战略资产；海量数据的采集与治理并不简单，且数据需在合规前提下流通利用而非一味封存。"
+    },
+    {
+      "id": "mc-064",
+      "type": "single",
+      "topic": "大数据概述",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "下列说法正确的是（ ）。",
+      "options": [
+        "有价值的数据是附属于企业经营核心业务的一部分数据",
+        "数据挖掘它的主要价值后就没有必要再进行分析了",
+        "所有数据都是有价值的",
+        "在大数据时代，收集、存储和分析数据非常简单"
+      ],
+      "answer": "A",
+      "explanation": "有价值的数据通常深度附属于企业核心业务流程；海量数据价值密度低，并非所有数据都有价值，且采集存储分析需要专业技术支撑。"
+    },
+    {
+      "id": "mc-065",
+      "type": "single",
+      "topic": "大数据概述",
+      "days": [
+        "D1",
+        "D3"
+      ],
+      "stem": "下面陈述不正确的是（ ）。",
+      "options": [
+        "大数据将实现科学决策",
+        "大数据使政府决策更加精准化",
+        "大数据彻底将群体性事件化解在萌芽状态",
+        "大数据将实现预测式决策"
+      ],
+      "answer": "C",
+      "explanation": "大数据可提升社会治理预警与决策水平，但“彻底将群体性事件化解在萌芽状态”表述过于绝对。"
+    },
+    {
+      "id": "mc-066",
+      "type": "single",
+      "topic": "Linux基础",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "不分页查看文件 test.txt 的内容是（ ）。",
+      "options": [
+        "less test.txt",
+        "more test.txt",
+        "echo test.txt",
+        "cat test.txt"
+      ],
+      "answer": "D",
+      "explanation": "`cat` 命令用于一次性不分页输出整个文件内容；`more` 和 `less` 为分页查看命令，`echo` 用于输出字符串。"
+    },
+    {
+      "id": "mc-067",
+      "type": "single",
+      "topic": "Linux基础",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "Linux 系统中可用（ ）指令修改文件权限。",
+      "options": [
+        "cat",
+        "chgrp",
+        "chmod",
+        "chown"
+      ],
+      "answer": "C",
+      "explanation": "`chmod` 用于修改文件/目录的读写执行权限；`chown` 修改所有者，`chgrp` 修改所属组，`cat` 查看文件内容。"
+    },
+    {
+      "id": "mc-068",
+      "type": "single",
+      "topic": "MapReduce",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "下列关于 MapReduce 模型的描述，错误的是哪一项？",
+      "options": [
+        "MapReduce 采用“分而治之”策略",
+        "MapReduce 设计的一个理念就是“计算向数据靠拢”",
+        "MapReduce 框架采用了 Master/Slave 架构",
+        "MapReduce 应用程序只用 Java 来写"
+      ],
+      "answer": "D",
+      "explanation": "MapReduce 不仅支持 Java，还可通过 Hadoop Streaming 使用 Python、C++、Shell 等语言编写应用程序。"
+    },
+    {
+      "id": "mc-069",
+      "type": "single",
+      "topic": "MapReduce",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "下面哪一项不是 MapReduce 体系结构主要部分？",
+      "options": [
+        "Client",
+        "JobTracker",
+        "TaskTracker 以及 Task",
+        "Job"
+      ],
+      "answer": "D",
+      "explanation": "MapReduce 1.x 体系结构主要由 Client、JobTracker、TaskTracker 及 Task 四部分组成，Job 是提交的作业对象而非体系结构组件。"
+    },
+    {
+      "id": "mc-070",
+      "type": "single",
+      "topic": "MapReduce",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "关于 MapReduce 的体系结构的描述，下列说法错误的是？",
+      "options": [
+        "Task 分为 Map Task 和 Reduce Task 两种，分别由 JobTracker 和 TaskTracker 启动",
+        "slot 分为 Map slot 和 Reduce slot 两种，分别供 MapTask 和 Reduce Task 使用",
+        "TaskTracker 使用“slot”等量划分本节点上的资源量（CPU、内存等）",
+        "TaskTracker 会周期性接收 JobTracker 发送过来的命令并执行相应的操作（如启动新任务、杀死任务等）"
+      ],
+      "answer": "A",
+      "explanation": "Map Task 和 Reduce Task 均由各自所在节点上的 TaskTracker 启动和监控，JobTracker 负责全局调度而非直接启动 Task。"
+    },
+    {
+      "id": "mc-071",
+      "type": "single",
+      "topic": "MapReduce",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "下列关于 MapReduce 工作流程，哪个描述是正确的？",
+      "options": [
+        "所有的数据交换都是通过 MapReduce 框架自身去实现的",
+        "不同的 Map 任务之间会进行通信",
+        "不同的 Reduce 任务之间可以发生信息交换",
+        "用户可以显式地从一台机器向另一台机器发送消息"
+      ],
+      "answer": "A",
+      "explanation": "MapReduce 中所有中间数据交换均由框架自身的 Shuffle 机制自动完成，不同 Map 之间及不同 Reduce 之间不能直接通信。"
+    },
+    {
+      "id": "mc-072",
+      "type": "single",
+      "topic": "MapReduce",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "下列关于 MapReduce 的说法，哪个描述是错误的？",
+      "options": [
+        "MapReduce 具有广泛的应用，比如关系代数运算、分组与聚合运算等",
+        "MapReduce 将复杂的、运行于大规模集群上的并行计算过程高度地抽象到了两个函数",
+        "编程人员在不会分布式并行编程的情况下，也可以很容易将自己的程序运行在分布式系统上，完成海量数据集的计算",
+        "不同的 Map 任务之间可以进行通信"
+      ],
+      "answer": "D",
+      "explanation": "MapReduce 设计原则要求各个 Map 任务相互独立执行，彼此之间不能进行通信。"
+    },
+    {
+      "id": "mc-073",
+      "type": "single",
+      "topic": "MapReduce",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "在使用 MapReduce 程序 WordCount 进行词频统计时，对于文本行“hello hadoop hello world”，经过 WordCount 程序的 Map 函数处理后直接输出的中间结果，应该是下面哪种形式（ ）？",
+      "options": [
+        "<\"hello\",2>、 <\"hadoop\",1>和<\"world\",1>",
+        "<\"hello\",<1,1>>、 <\"hadoop\",1>和<\"world\",1>",
+        "<\"hello\",1>、 <\"hello\",1>、 <\"hadoop\",1>和<\"world\",1>",
+        "<\"hello\",1,1>、 <\"hadoop\",1>和<\"world\",1>"
+      ],
+      "answer": "C",
+      "explanation": "Map 函数逐词扫描文本行“hello hadoop hello world”并直接输出 `<单词, 1>`，尚未经过分组聚合，故输出两个 `<\"hello\",1>` 及各自为 1 的键值对。"
+    },
+    {
+      "id": "mc-074",
+      "type": "single",
+      "topic": "MapReduce",
+      "days": [
+        "D1",
+        "D2"
+      ],
+      "stem": "下列关于 PageRank 算法在 MapReduce 中的实现的描述，错误的是？",
+      "options": [
+        "解析网页的任务就是分析一个页面的链接数，但是不赋初值",
+        "PageRank 分配就是多次迭代计算页面的 PageRank 值",
+        "收敛阶段的任务就是由一个非并行组件决定是否达到收敛",
+        "一般判断是否收敛的条件是所有网页的 PageRank 值不再变化，或者运行 30 次以后我们就认为已经收敛了"
+      ],
+      "answer": "A",
+      "explanation": "PageRank 的网页解析阶段在分析出链数的同时，会为每个网页赋予初始 PageRank 值（如 1.0 或 1/N），并非“不赋初值”。"
+    },
+    {
+      "id": "mc-075",
+      "type": "single",
+      "topic": "NoSQL与分布式数据库",
+      "days": [
+        "D1",
+        "D3"
+      ],
+      "stem": "关系数据库已经无法满足 Web 2.0 的需求，主要表现在以下几个方面，除了（ ）。",
+      "options": [
+        "无法满足海量数据的管理需求",
+        "无法满足数据高并发的需求",
+        "无法满足高可扩展性和高可用性的需求",
+        "使用难度高"
+      ],
+      "answer": "D",
+      "explanation": "传统关系数据库难以满足 Web 2.0 时代海量数据存储、高并发读写及高可扩展/高可用需求，并非因为“使用难度高”。"
+    },
+    {
+      "id": "mc-076",
+      "type": "single",
+      "topic": "NoSQL与分布式数据库",
+      "days": [
+        "D1",
+        "D3"
+      ],
+      "stem": "NoSQL 数据库的 BASE 特性不包括（ ）。",
+      "options": [
+        "持续性",
+        "基本可用",
+        "软状态",
+        "最终一致性"
+      ],
+      "answer": "A",
+      "explanation": "BASE 特性包含基本可用（Basically Available）、软状态（Soft State）和最终一致性（Eventual Consistency），不包括“持续性”。"
+    },
+    {
+      "id": "mc-077",
+      "type": "single",
+      "topic": "NoSQL与分布式数据库",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "关于 CAP 的说法，下列选项中不正确的是（ ）？",
+      "options": [
+        "一致性，是指任何一个读操作总是能够读到之前完成的写操作的结果量",
+        "一个分布式系统可以同时满足一致性、可用性和分区容忍性这三个需求",
+        "可用性，是指快速获取数据",
+        "分区容忍性，是指当出现网络分区的情况时（即系统中的一部分节点无法和其他节点进行通信），分离的系统也能够正常运行"
+      ],
+      "answer": "B",
+      "explanation": "CAP 定理指出，一个分布式系统最多只能同时满足一致性（C）、可用性（A）和分区容忍性（P）中的两项，不可能同时满足三者。"
+    },
+    {
+      "id": "mc-078",
+      "type": "single",
+      "topic": "NoSQL与分布式数据库",
+      "days": [
+        "D1",
+        "D3"
+      ],
+      "stem": "下列关于键值数据库的描述，哪一项是错误的？",
+      "options": [
+        "扩展性好，灵活性好",
+        "大量写操作时性能高",
+        "无法存储结构化信息",
+        "条件查询效率高"
+      ],
+      "answer": "D",
+      "explanation": "键值数据库按 Key 查找极快、扩展性好、写性能高，但缺乏二级索引与结构化查询能力，条件查询效率很低。"
+    },
+    {
+      "id": "mc-079",
+      "type": "single",
+      "topic": "NoSQL与分布式数据库",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "下列说法中，关于文档存储数据库说法正确的是？",
+      "options": [
+        "文档存储数据库是文档管理系统",
+        "文档存储数据库是用于存储和管理文档，其中文档是非结构化的数据",
+        "文档存储数据库存储的文档可以是不同结构的",
+        "文档存储数据库主要应用于会话存储和购物车等场景"
+      ],
+      "answer": "C",
+      "explanation": "文档存储数据库（如 MongoDB）无固定模式约束，同一集合中存储的文档可以具有不同的结构；文档通常为 JSON/BSON 等半结构化数据。"
+    },
+    {
+      "id": "mc-080",
+      "type": "single",
+      "topic": "HDFS",
+      "days": [
+        "D2",
+        "D3"
+      ],
+      "stem": "在 HDFS 中，NameNode 的主要功能是什么？",
+      "options": [
+        "文件内存保存在磁盘中",
+        "存储文件内容",
+        "存储元数据",
+        "维护了 block id 到 datanode 本地文件的映射关系"
+      ],
+      "answer": "C",
+      "explanation": "NameNode 负责管理文件系统命名空间并存储元数据；存储文件内容及维护 block id 到本地文件的映射是 DataNode 的职责。"
+    },
+    {
+      "id": "mc-081",
+      "type": "single",
+      "topic": "HDFS",
+      "days": [
+        "D2",
+        "D3"
+      ],
+      "stem": "关于 SecondaryNameNode 哪项是正确的？",
+      "options": [
+        "它是 NameNode 的热备",
+        "它对内存没有要求",
+        "它的目的是帮助 NameNode 合并编辑日志，减少 NameNode 启动时间",
+        "SecondaryNameNode 应与 NameNode 部署到一个节点"
+      ],
+      "answer": "C",
+      "explanation": "SecondaryNameNode 定期合并 FsImage 与 EditLog 以减轻 NameNode 负担并缩短重启时间；它不是热备，需要与 NameNode 相当的内存且应独立部署。"
+    },
+    {
+      "id": "mc-082",
+      "type": "single",
+      "topic": "HDFS",
+      "days": [
+        "D2",
+        "D3"
+      ],
+      "stem": "Namenode 在启动时自动进入安全模式，在安全模式阶段，说法错误的是（ ）。",
+      "options": [
+        "安全模式目的是在系统启动时检查各个 DataNode 上数据块的有效性",
+        "根据策略对数据块进行必要的复制或删除",
+        "当数据块最小百分比数满足的最小副本数条件时，会自动退出安全模式",
+        "文件系统允许有修改"
+      ],
+      "answer": "D",
+      "explanation": "HDFS 安全模式（SafeMode）下文件系统处于只读状态，严禁任何写、删除或修改操作。"
+    },
+    {
+      "id": "mc-083",
+      "type": "single",
+      "topic": "HDFS",
+      "days": [
+        "D2",
+        "D3"
+      ],
+      "stem": "考虑到安全和效率，Hadoop 设计了机架感知功能，下面关于机架感知说法正确的是（ ）。",
+      "options": [
+        "三个冗余备份可在同一个机架上",
+        "三个冗余备份在不同的机架上",
+        "三个冗余备份其中有两个在同一个机架上，另外一个备份在不同的机架上",
+        "上述说法都不对"
+      ],
+      "answer": "C",
+      "explanation": "HDFS 默认机架感知副本策略为：两个副本放在同一机架的不同节点，第三个副本放在不同机架的节点，兼顾容错与网络带宽效率。"
+    },
+    {
+      "id": "mc-084",
+      "type": "single",
+      "topic": "HDFS",
+      "days": [
+        "D2",
+        "D3"
+      ],
+      "stem": "以下哪个命令可以不能用来操作 HDFS 文件？",
+      "options": [
+        "hadoop fs",
+        "hdfs dfs",
+        "hadoop dfs",
+        "hdfs fs"
+      ],
+      "answer": "D",
+      "explanation": "操作 HDFS 文件的合法命令前缀包括 `hadoop fs`、`hdfs dfs` 及旧版的 `hadoop dfs`，不存在 `hdfs fs` 命令。"
+    },
+    {
+      "id": "mc-085",
+      "type": "single",
+      "topic": "HBase",
+      "days": [
+        "D2",
+        "D3"
+      ],
+      "stem": "HBase 只有一个针对行健的索引，如要要访问 HBase 表中的行，下面哪种方式是不可行的？",
+      "options": [
+        "通过单个行健访问",
+        "通过时间戳访问",
+        "通过一个行健的区间来访问",
+        "全表扫描"
+      ],
+      "answer": "B",
+      "explanation": "HBase 访问表中的行仅有三种方式：通过单个行键、通过行键区间（Scan 起止键）或全表扫描，不能直接单独通过时间戳索引行。"
+    },
+    {
+      "id": "mc-086",
+      "type": "single",
+      "topic": "HBase",
+      "days": [
+        "D2",
+        "D3"
+      ],
+      "stem": "如果对 HBase 表添加数据记录，可以使用（ ）命令进行操作。",
+      "options": [
+        "create",
+        "get",
+        "put",
+        "scan"
+      ],
+      "answer": "C",
+      "explanation": "HBase Shell 中使用 `put` 命令向表中插入或更新数据记录；`create` 建表，`get` 查单行，`scan` 扫描表。"
+    },
+    {
+      "id": "mc-087",
+      "type": "single",
+      "topic": "Hadoop与YARN",
+      "days": [
+        "D2",
+        "D3"
+      ],
+      "stem": "下面哪个不是 Hadoop 1.0 的组件（ ）。",
+      "options": [
+        "HDFS",
+        "YARN",
+        "NameNode 和 DataNode",
+        "MapReduce"
+      ],
+      "answer": "B",
+      "explanation": "YARN 是在 Hadoop 2.0 中才引入的集群资源管理与调度框架，不属于 Hadoop 1.0 组件。"
+    },
+    {
+      "id": "mc-088",
+      "type": "single",
+      "topic": "大数据概述",
+      "days": [
+        "D2",
+        "D3"
+      ],
+      "stem": "大数据的 4V 特征中的 Volume 是指（ ）。",
+      "options": [
+        "价值密度低",
+        "处理速度快",
+        "数据类型繁多",
+        "数据体量巨大"
+      ],
+      "answer": "D",
+      "explanation": "4V 中 Volume 指数据体量巨大；Variety 指数据类型繁多，Velocity 指处理速度快，Value 指价值密度低。"
+    },
+    {
+      "id": "mc-089",
+      "type": "single",
+      "topic": "大数据概述",
+      "days": [
+        "D2"
+      ],
+      "stem": "下列关于大数据的说法中，错误的是（ ）。",
+      "options": [
+        "大数据具有体量大、结构单一、时效性强的特征。",
+        "处理大数据需采用新型计算架构和智能算法等新技术。",
+        "大数据的应用注重相关分析而不是因果分析。",
+        "大数据的目的在于发现新的知识与洞察并进行科学决策。"
+      ],
+      "answer": "A",
+      "explanation": "大数据包含结构化、半结构化和非结构化数据，具有“数据类型多样”特征，并非“结构单一”。"
+    },
+    {
+      "id": "mc-090",
+      "type": "single",
+      "topic": "大数据概述",
+      "days": [
+        "D2",
+        "D3"
+      ],
+      "stem": "下列关于大数据预测的说法中，错误的是（ ）。",
+      "options": [
+        "人类的生活正在被大数据预测深刻改变",
+        "预测性分析是大数据最核心的功能",
+        "分析从“面向已经发生的过去”转向“面向即将发生的未来”是大数据与传统数据的最大区别",
+        "大数据预测则是基本大数据和预测模型去预测过去某件事情的概率"
+      ],
+      "answer": "D",
+      "explanation": "大数据预测是基于大数据与预测模型去预测“未来”某件事情发生的概率，而不是预测“过去”。"
+    },
+    {
+      "id": "mc-091",
+      "type": "single",
+      "topic": "大数据概述",
+      "days": [
+        "D2",
+        "D3"
+      ],
+      "stem": "下列关于大数据的分析理念的说法中，错误的是（ ）。",
+      "options": [
+        "在数据基础上倾向于全体数据而不是抽样数据",
+        "在分析方法上更注重相关分析而不是因果分析",
+        "在分析效果上更追究效率而不是绝对精确",
+        "在数据规模上强调相对数据而不是绝对数据"
+      ],
+      "answer": "D",
+      "explanation": "大数据的三大核心思维理念为：全体而非抽样、效率/混杂而非绝对精确、相关而非因果，不存在选项 D 的说法。"
+    },
+    {
+      "id": "mc-092",
+      "type": "single",
+      "topic": "大数据概述",
+      "days": [
+        "D2"
+      ],
+      "stem": "在数据生命周期管理实践中，（ ）是执行方法。",
+      "options": [
+        "数据存储和备份规范",
+        "数据管理和维护",
+        "数据价值发觉和利用",
+        "数据应用开发和管理"
+      ],
+      "answer": "B",
+      "explanation": "数据生命周期管理实践中，数据存储和备份规范是基础，数据管理和维护是执行方法，数据价值发掘与利用是目标。"
+    },
+    {
+      "id": "mc-093",
+      "type": "single",
+      "topic": "大数据概述",
+      "days": [
+        "D2",
+        "D3"
+      ],
+      "stem": "当前社会中，最为突出的大数据环境是（ ）。",
+      "options": [
+        "互联网",
+        "物联网",
+        "综合国力",
+        "自然资源"
+      ],
+      "answer": "A",
+      "explanation": "在当前社会中，互联网（含移动互联网、电商与社交网络）是产生、汇聚与应用海量数据最为突出的大数据环境。"
+    },
+    {
+      "id": "mc-094",
+      "type": "single",
+      "topic": "Hive与数据仓库",
+      "days": [
+        "D2"
+      ],
+      "stem": "下列哪一个不属于大数据产业的产业链环节？",
+      "options": [
+        "数据存储层",
+        "数据源层",
+        "数据分析层",
+        "数据应用层"
+      ],
+      "answer": "A",
+      "explanation": "教材将大数据产业链划分为 IT 基础设施层、数据源层、数据管理层、数据分析层、数据平台层和数据应用层，不含单独的“数据存储层”。"
+    },
+    {
+      "id": "mc-095",
+      "type": "single",
+      "topic": "NoSQL与分布式数据库",
+      "days": [
+        "D2",
+        "D3"
+      ],
+      "stem": "下列关于云数据库与其他数据库的关系，哪个是错误的？（ ）",
+      "options": [
+        "从数据模型的角度来说，云数据库并非一种全新的数据库技术",
+        "云数据库并没有专属于自己的数据模型，云数据库所采用的数据模型可以是关系数据库所使用的关系模型",
+        "同一个公司只能提供采用不同数据模型的单个云数据库服务",
+        "许多公司在开发云数据库时，后端数据库都是直接使用现有的各种关系数据库或 NoSQL 数据库产品"
+      ],
+      "answer": "C",
+      "explanation": "同一家云服务商可以同时提供采用多种不同数据模型的多个云数据库服务（如同时提供关系型 RDS 和 NoSQL 云数据库）。"
+    },
+    {
+      "id": "mc-096",
+      "type": "single",
+      "topic": "MapReduce",
+      "days": [
+        "D2",
+        "D3"
+      ],
+      "stem": "下列说法有误的是？",
+      "options": [
+        "Hadoop MapReduce 是 MapReduce 的开源实现，后者比前者使用门槛低很多",
+        "MapReduce 非共享式，容错性好",
+        "MapReduce 批处理、非实时、数据密集型",
+        "MapReduce 采用“分而治之”策略"
+      ],
+      "answer": "A",
+      "explanation": "表述正好说反：Google MapReduce 为闭源系统，而 Hadoop MapReduce 是其开源实现，前者（Hadoop MapReduce）比后者使用门槛低很多。"
+    },
+    {
+      "id": "mc-097",
+      "type": "single",
+      "topic": "NoSQL与分布式数据库",
+      "days": [
+        "D2"
+      ],
+      "stem": "下列不属于 NoSQL 的三大基石之一的是（ ）？",
+      "options": [
+        "CAP",
+        "BASE",
+        "最终一致性",
+        "DN8"
+      ],
+      "answer": "D",
+      "explanation": "NoSQL 的三大理论基石为 CAP 理论、BASE 理论和最终一致性，不包含 DN8。"
+    },
+    {
+      "id": "mc-098",
+      "type": "single",
+      "topic": "Linux基础",
+      "days": [
+        "D3"
+      ],
+      "stem": "解压 .tar.gz 结尾的 HBase 压缩包使用的 Linux 命令是（ ）。",
+      "options": [
+        "tar -zxvf",
+        "tar -zx",
+        "tar -s",
+        "tar -nf"
+      ],
+      "answer": "A",
+      "explanation": "教材第 2 章（P36）Linux 安装命令常用 `tar -zxvf`：`-z` 调用 gzip 解压，`-x` 提取归档，`-v` 显示过程，`-f` 指定压缩包文件名。"
+    },
+    {
+      "id": "fb-001",
+      "type": "fill",
+      "topic": "HDFS",
+      "days": [
+        "D1",
+        "D3"
+      ],
+      "stem": "Hadoop 平台的文件系统为____。",
+      "answer": "HDFS",
+      "acceptedAnswers": [
+        "HDFS",
+        "Hadoop分布式文件系统"
+      ],
+      "explanation": "Hadoop 平台的底层分布式文件系统为 HDFS（Hadoop Distributed File System）。"
+    },
+    {
+      "id": "fb-002",
+      "type": "fill",
+      "topic": "HDFS",
+      "days": [
+        "D1"
+      ],
+      "stem": "HDFS 采用了典型的____系统架构，一个 HDFS 集群通常包含一个 NameNode 节点和若干个 DataNodes 节点。",
+      "answer": "主从（Master/Slave）",
+      "acceptedAnswers": [
+        "主从",
+        "Master/Slave",
+        "主从（Master/Slave）",
+        "主从(Master/Slave)",
+        "主从架构",
+        "主从模式",
+        "主从结构"
+      ],
+      "explanation": "HDFS 采用典型的主从架构，由一个主节点 NameNode 和多个从节点 DataNode 组成。"
+    },
+    {
+      "id": "fb-003",
+      "type": "fill",
+      "topic": "HDFS",
+      "days": [
+        "D1"
+      ],
+      "stem": "____负责 HDFS 数据存储。",
+      "answer": "DataNode",
+      "acceptedAnswers": [
+        "DataNode",
+        "数据节点",
+        "datanode"
+      ],
+      "explanation": "DataNode（数据节点）负责 HDFS 文件数据块的实际存储与读写服务。"
+    },
+    {
+      "id": "fb-004",
+      "type": "fill",
+      "topic": "HDFS",
+      "days": [
+        "D1",
+        "D3"
+      ],
+      "stem": "NameNode 维护着两个重要文件，其中存储文件系统元数据信息的是____文件，保存 HDFS 客户端执行的所有操作记录的文件是操作日志文件/edits文件。",
+      "answer": "FsImage",
+      "acceptedAnswers": [
+        "FsImage",
+        "fsimage",
+        "镜像文件"
+      ],
+      "explanation": "NameNode 维护 FsImage（命名空间镜像文件，存储元数据快照）和 Edits（操作日志文件）两个核心文件。"
+    },
+    {
+      "id": "fb-005",
+      "type": "fill",
+      "topic": "HDFS",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "为了保证文件的安全性，HDFS 提供备份 NameNode 元数据和增加____节点两种基本方案。",
+      "answer": "SecondaryNameNode",
+      "acceptedAnswers": [
+        "SecondaryNameNode",
+        "第二名称节点",
+        "Secondary NameNode",
+        "SNN"
+      ],
+      "explanation": "HDFS 通过备份 NameNode 元数据和引入 SecondaryNameNode（第二名称节点）来提升元数据安全性并缩短恢复时间。"
+    },
+    {
+      "id": "fb-006",
+      "type": "fill",
+      "topic": "HDFS",
+      "days": [
+        "D1",
+        "D3"
+      ],
+      "stem": "HDFS 中当前 block 大小为 128M，如果当前要上传到 HDFS 中的文件大小为 300M，那么在存储时会分配____个 block 进行存储。",
+      "answer": "3",
+      "acceptedAnswers": [
+        "3",
+        "三"
+      ],
+      "explanation": "300MB ÷ 128MB = 2 余 44MB，最后剩余 44MB 单独占用 1 个块，故共分配 3 个 Block。"
+    },
+    {
+      "id": "fb-007",
+      "type": "fill",
+      "topic": "HDFS",
+      "days": [
+        "D1"
+      ],
+      "stem": "将 hdfs 上的文件下载到本地的 shell 命令为：`hadoop fs -____ /hive/test/student.txt /headless/Desktop/workspace/hive_cmd`",
+      "answer": "get",
+      "acceptedAnswers": [
+        "get",
+        "copyToLocal"
+      ],
+      "explanation": "将 HDFS 文件下载到本地的常用命令为 `hadoop fs -get <hdfs路径> <本地路径>`（或 `-copyToLocal`）。"
+    },
+    {
+      "id": "fb-008",
+      "type": "fill",
+      "topic": "HDFS",
+      "days": [
+        "D1",
+        "D3"
+      ],
+      "stem": "存储系统的类别有____、文件存储、对象存储。",
+      "answer": "块存储",
+      "acceptedAnswers": [
+        "块存储",
+        "块级存储"
+      ],
+      "explanation": "主流存储系统按访问方式分为块存储、文件存储和对象存储三大类。"
+    },
+    {
+      "id": "fb-009",
+      "type": "fill",
+      "topic": "HDFS",
+      "days": [
+        "D1"
+      ],
+      "stem": "____是将数据分散存储在多台独立的设备上，采用可扩展的系统结构，多台存储服务器分担存储负荷，利用元数据定位数据在服务器中的存储位置，具有较高的系统可靠性、可用性和存取效率，并且易于扩展。",
+      "answer": "分布式存储",
+      "acceptedAnswers": [
+        "分布式存储",
+        "分布式存储系统"
+      ],
+      "explanation": "分布式存储将数据分散存放在多台独立服务器上，通过元数据定位，具备高可靠、高可用与易扩展特性。"
+    },
+    {
+      "id": "fb-010",
+      "type": "fill",
+      "topic": "HBase",
+      "days": [
+        "D1",
+        "D2"
+      ],
+      "stem": "HBase 是一个建立在 HDFS 之上，面向列的针对____的可伸缩、高可靠、高性能、分布式数据库。",
+      "answer": "半结构化数据",
+      "acceptedAnswers": [
+        "半结构化数据",
+        "半结构化"
+      ],
+      "explanation": "教材第 3 章/第 4 章指出 HBase 面向列存储，主要针对半结构化与非结构化的松散数据，具备可伸缩、高可靠、高性能特性。"
+    },
+    {
+      "id": "fb-011",
+      "type": "fill",
+      "topic": "HBase",
+      "days": [
+        "D1",
+        "D2"
+      ],
+      "stem": "HBase 中通过 HDFS 存储底层数据，通过____提供消息通信机制。",
+      "answer": "ZooKeeper",
+      "acceptedAnswers": [
+        "ZooKeeper",
+        "Zookeeper",
+        "zookeeper"
+      ],
+      "explanation": "HBase 依托 HDFS 存储底层数据，依托 ZooKeeper 提供分布式协同与消息通信机制。"
+    },
+    {
+      "id": "fb-012",
+      "type": "fill",
+      "topic": "HBase",
+      "days": [
+        "D1",
+        "D3"
+      ],
+      "stem": "HBase 操作中，给用户 bd1_cg 分配对表 t1 有读写的权限是：`____ 'bd1_cg','RW','t1'`",
+      "answer": "grant",
+      "acceptedAnswers": [
+        "grant"
+      ],
+      "explanation": "HBase 权限控制使用 `grant '用户','权限','表名'` 命令授予读写等权限。"
+    },
+    {
+      "id": "fb-013",
+      "type": "fill",
+      "topic": "HBase",
+      "days": [
+        "D1",
+        "D3"
+      ],
+      "stem": "列式存储数据库可以高效地存储数据，也可以快速的处理针对批量数据的____。",
+      "answer": "查询",
+      "acceptedAnswers": [
+        "查询",
+        "查询操作",
+        "聚合查询",
+        "分析查询",
+        "读写"
+      ],
+      "explanation": "列式存储同列数据连续存放、压缩比高，既能高效存储，又能快速处理针对批量数据的查询（统计/聚合分析）。"
+    },
+    {
+      "id": "fb-014",
+      "type": "fill",
+      "topic": "Hive与数据仓库",
+      "days": [
+        "D1"
+      ],
+      "stem": "Hive 是由____公司开源的大数据处理组件。",
+      "answer": "Facebook",
+      "acceptedAnswers": [
+        "Facebook",
+        "facebook",
+        "Meta"
+      ],
+      "explanation": "Hive 最初由 Facebook 开源，后捐赠给 Apache 软件基金会，用于解决海量日志的 SQL 统计分析问题。"
+    },
+    {
+      "id": "fb-015",
+      "type": "fill",
+      "topic": "Hive与数据仓库",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "Hive 是基于 Hadoop 的一个____工具，最初用于解决海量结构化日志数据的统计问题。",
+      "answer": "数据仓库",
+      "acceptedAnswers": [
+        "数据仓库",
+        "数仓"
+      ],
+      "explanation": "Hive 是基于 Hadoop 的数据仓库工具，可将结构化数据文件映射为数据库表并提供类 SQL 查询。"
+    },
+    {
+      "id": "fb-016",
+      "type": "fill",
+      "topic": "Hive与数据仓库",
+      "days": [
+        "D1",
+        "D2"
+      ],
+      "stem": "Hive 是基于____文件系统之上的数据仓库架构，可以将结构化的数据文件映射成为一张数据库表，为数据仓库的管理提供了数据 ETL 工具、数据存储管理和大型数据集的查询和分析功能。",
+      "answer": "Hadoop（或 HDFS）",
+      "acceptedAnswers": [
+        "Hadoop",
+        "HDFS",
+        "Hadoop（或 HDFS）",
+        "Hadoop/HDFS"
+      ],
+      "explanation": "Hive 构建于 Hadoop 分布式文件系统（HDFS）之上，为大数据提供数据仓库管理和查询分析能力。"
+    },
+    {
+      "id": "fb-017",
+      "type": "fill",
+      "topic": "Hive与数据仓库",
+      "days": [
+        "D1",
+        "D2"
+      ],
+      "stem": "Hive 提供的是____服务。",
+      "answer": "数据仓库",
+      "acceptedAnswers": [
+        "数据仓库",
+        "数仓"
+      ],
+      "explanation": "Hive 提供的是数据仓库服务，支持用 HiveQL 对存储在 HDFS 上的海量数据进行离线分析。"
+    },
+    {
+      "id": "fb-018",
+      "type": "fill",
+      "topic": "Hive与数据仓库",
+      "days": [
+        "D1",
+        "D3"
+      ],
+      "stem": "hive 中可以使用____关键字查询数据库。",
+      "answer": "show",
+      "acceptedAnswers": [
+        "show",
+        "show databases"
+      ],
+      "explanation": "Hive 中查看已有数据库列表使用 `show databases;` 语句，关键字为 `show`。"
+    },
+    {
+      "id": "fb-019",
+      "type": "fill",
+      "topic": "Hive与数据仓库",
+      "days": [
+        "D1",
+        "D2"
+      ],
+      "stem": "hive 中可以使用____关键字来限制返回的行数。",
+      "answer": "limit",
+      "acceptedAnswers": [
+        "limit"
+      ],
+      "explanation": "HiveQL 与标准 SQL 一致，使用 `limit` 关键字限制查询返回的结果行数。"
+    },
+    {
+      "id": "fb-020",
+      "type": "fill",
+      "topic": "Hive与数据仓库",
+      "days": [
+        "D1",
+        "D2"
+      ],
+      "stem": "Hive 中使用____关键字创建一个外部表。",
+      "answer": "external",
+      "acceptedAnswers": [
+        "external"
+      ],
+      "explanation": "Hive 建表语句中使用 `create external table ...` 关键字创建外部表，删除外部表不会删除底层数据文件。"
+    },
+    {
+      "id": "fb-021",
+      "type": "fill",
+      "topic": "Hive与数据仓库",
+      "days": [
+        "D1",
+        "D3"
+      ],
+      "stem": "Hive 中关键字____把 map 中的每一个元素的键值对或 array 中的元素单独生成一个行。",
+      "answer": "explode",
+      "acceptedAnswers": [
+        "explode"
+      ],
+      "explanation": "Hive 表生成函数（UDTF）`explode` 可将 array 的每个元素或 map 的每个键值对拆分为多行输出。"
+    },
+    {
+      "id": "fb-022",
+      "type": "fill",
+      "topic": "Hive与数据仓库",
+      "days": [
+        "D1",
+        "D2"
+      ],
+      "stem": "将下列 hive 命令补充完整，修改表分区信息，添加分区：`____ table 分区表名 add if not exists partition(分区字段名=分区字段值);`",
+      "answer": "alter",
+      "acceptedAnswers": [
+        "alter"
+      ],
+      "explanation": "Hive 修改表结构或添加分区的标准 DDL 语法为 `alter table 表名 add if not exists partition(...);`。"
+    },
+    {
+      "id": "fb-023",
+      "type": "fill",
+      "topic": "Hive与数据仓库",
+      "days": [
+        "D1",
+        "D3"
+      ],
+      "stem": "将下列 hive 命令补充完整，通过查询语句向表中插入数据：",
+      "answer": "overwrite",
+      "acceptedAnswers": [
+        "overwrite",
+        "into"
+      ],
+      "explanation": "Hive 将查询结果覆盖写入指定分区表的常用语句为 `insert overwrite table ... select ...`（追加写入用 `into`）。",
+      "code": "insert ____ table stu partition(depart='JC') select id,name,gender,age from stuinfo where depart='JC';\nselect * from stu;"
+    },
+    {
+      "id": "fb-024",
+      "type": "fill",
+      "topic": "Hive与数据仓库",
+      "days": [
+        "D1",
+        "D2"
+      ],
+      "stem": "数据仓库是一个____的、集成的、相对稳定的、反映历史变化的数据集合，用于支持管理决策。",
+      "answer": "面向主题",
+      "acceptedAnswers": [
+        "面向主题",
+        "面向主题的"
+      ],
+      "explanation": "Inmon 对数据仓库的经典定义：面向主题的、集成的、相对稳定的、反映历史变化的数据集合。"
+    },
+    {
+      "id": "fb-025",
+      "type": "fill",
+      "topic": "Hive与数据仓库",
+      "days": [
+        "D1",
+        "D3"
+      ],
+      "stem": "目前最流行的数据仓库数据模型是____。",
+      "answer": "多维数据模型",
+      "acceptedAnswers": [
+        "多维数据模型",
+        "多维模型"
+      ],
+      "explanation": "数据仓库最流行的数据模型是多维数据模型（具体物理实现常采用星型模型或雪花模型）。"
+    },
+    {
+      "id": "fb-026",
+      "type": "fill",
+      "topic": "Hive与数据仓库",
+      "days": [
+        "D1",
+        "D3"
+      ],
+      "stem": "____允许从多个维度来对数据建模，并提供多维的视角以观察数据。",
+      "answer": "数据立方体",
+      "acceptedAnswers": [
+        "数据立方体",
+        "多维数据模型",
+        "立方体",
+        "Cube"
+      ],
+      "explanation": "数据立方体（Data Cube）允许从多个维度对数据建模，并提供多维视角以供 OLAP 分析观察。"
+    },
+    {
+      "id": "fb-027",
+      "type": "fill",
+      "topic": "Hive与数据仓库",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "____是指在维的不同层次间的变化，从上层降到下一层，或者说是将汇总数据拆分成更加细节的数据。",
+      "answer": "下钻",
+      "acceptedAnswers": [
+        "下钻",
+        "钻取"
+      ],
+      "explanation": "下钻（Drill-down）是在维层次间由粗粒度向细粒度展开，将汇总数据拆分为更细节的数据。"
+    },
+    {
+      "id": "fb-028",
+      "type": "fill",
+      "topic": "Hive与数据仓库",
+      "days": [
+        "D1"
+      ],
+      "stem": "____实际上就是下钻的逆操作，即从细粒度数据向高层的聚合。",
+      "answer": "上卷",
+      "acceptedAnswers": [
+        "上卷",
+        "卷起"
+      ],
+      "explanation": "上卷（Roll-up）是下钻的逆操作，通过沿维层次上升或减少维数实现细粒度数据向高层的聚合。"
+    },
+    {
+      "id": "fb-029",
+      "type": "fill",
+      "topic": "Hive与数据仓库",
+      "days": [
+        "D1"
+      ],
+      "stem": "____操作通过在两个或多个维上进行选择，定义子数据立方体。",
+      "answer": "切块",
+      "acceptedAnswers": [
+        "切块",
+        "切片和切块"
+      ],
+      "explanation": "切块（Dice）是在两个或多个维度上进行条件选择以定义子数据立方体（在单个维度上选择称为切片 Slice）。"
+    },
+    {
+      "id": "fb-030",
+      "type": "fill",
+      "topic": "Hive与数据仓库",
+      "days": [
+        "D1",
+        "D3"
+      ],
+      "stem": "____即维的位置的互换，就像是二维表的行列转换。",
+      "answer": "旋转",
+      "acceptedAnswers": [
+        "旋转",
+        "转轴"
+      ],
+      "explanation": "旋转（Pivot，又称转轴）是交换维的显示位置，类似二维数据表的行列转换。"
+    },
+    {
+      "id": "fb-031",
+      "type": "fill",
+      "topic": "数据可视化",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "____是指将结构或非结构化的数据转换成适当的可视化图表，然后将隐藏在数据中的信息直接展现在人们面前，是一种关于数据视觉表现形式的科学技术研究。",
+      "answer": "数据可视化",
+      "acceptedAnswers": [
+        "数据可视化",
+        "可视化"
+      ],
+      "explanation": "数据可视化研究如何将结构化或非结构化数据转化为直观图表，揭示数据中隐藏的规律与信息。"
+    },
+    {
+      "id": "fb-032",
+      "type": "fill",
+      "topic": "数据可视化",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "常见的 JavaScript 数据可视化工具有____、FushionCarts、Dgraphs、Datawrapper、Google Charts、HighCharts 和 D3.js 等。",
+      "answer": "ECharts（或 Flot）",
+      "acceptedAnswers": [
+        "ECharts",
+        "Flot",
+        "Echarts",
+        "ECharts（或 Flot）"
+      ],
+      "explanation": "常见 JavaScript 可视化工具包括 ECharts、Flot、FusionCharts、Dygraphs、Datawrapper、Google Charts、HighCharts 和 D3.js 等（教材 P277 亦重点列举了 Google Chart API、D3、Visual.ly、Raphaël、Flot 等）。"
+    },
+    {
+      "id": "fb-033",
+      "type": "fill",
+      "topic": "MapReduce",
+      "days": [
+        "D1",
+        "D3"
+      ],
+      "stem": "____负责 MapReduce 任务调度。",
+      "answer": "JobTracker",
+      "acceptedAnswers": [
+        "JobTracker",
+        "YARN",
+        "ResourceManager"
+      ],
+      "explanation": "在 Hadoop 1.x 架构中，JobTracker 负责 MapReduce 作业的全局资源管理与任务调度（Hadoop 2.x 中由 YARN 负责）。"
+    },
+    {
+      "id": "fb-034",
+      "type": "fill",
+      "topic": "Hadoop与YARN",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "____是一个为分布式应用提供协同服务的软件，提供包括配置维护、域名服务、分布式同步、组服务等功能，用于解决分布式环境下的数据管理问题。",
+      "answer": "ZooKeeper",
+      "acceptedAnswers": [
+        "ZooKeeper",
+        "Zookeeper",
+        "zookeeper"
+      ],
+      "explanation": "Apache ZooKeeper 为分布式应用提供配置维护、域名服务、分布式同步、组服务等高可靠协同服务。"
+    },
+    {
+      "id": "fb-035",
+      "type": "fill",
+      "topic": "大数据概述",
+      "days": [
+        "D1",
+        "D2"
+      ],
+      "stem": "____是无法在一定时间内用常规软件工具对其内容进行抓取、管理和处理的数据集合。",
+      "answer": "大数据",
+      "acceptedAnswers": [
+        "大数据",
+        "Big Data"
+      ],
+      "explanation": "该句为麦肯锡/维基百科对“大数据”的标准定义，强调常规软件工具在可容忍时间内难以处理。"
+    },
+    {
+      "id": "fb-036",
+      "type": "fill",
+      "topic": "大数据概述",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "大数据分为结构化、____和非结构化三种。",
+      "answer": "半结构化",
+      "acceptedAnswers": [
+        "半结构化",
+        "半结构化数据"
+      ],
+      "explanation": "大数据按结构形态可分为结构化数据、半结构化数据（如 XML、JSON、日志）和非结构化数据三大类。"
+    },
+    {
+      "id": "fb-037",
+      "type": "fill",
+      "topic": "大数据概述",
+      "days": [
+        "D1",
+        "D2"
+      ],
+      "stem": "大数据的主要特征表现为____、处理速度快、数据容量大、商业价值高。",
+      "answer": "数据类型繁多",
+      "acceptedAnswers": [
+        "数据类型繁多",
+        "数据类型多",
+        "多样化",
+        "种类繁多",
+        "多样性",
+        "Variety"
+      ],
+      "explanation": "教材第 1 章（P8）原文定义大数据 4V 特征为：数据量大（Volume）、数据类型繁多（Variety）、处理速度快（Velocity）和价值密度低（Value）。"
+    },
+    {
+      "id": "fb-038",
+      "type": "fill",
+      "topic": "大数据概述",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "大数据存储面临的挑战有系统问题、应用问题和____。",
+      "answer": "管理问题",
+      "acceptedAnswers": [
+        "管理问题",
+        "管理"
+      ],
+      "explanation": "教材将大数据存储面临的挑战归纳为系统问题、应用问题和管理问题三个方面。"
+    },
+    {
+      "id": "fb-039",
+      "type": "fill",
+      "topic": "Hive与数据仓库",
+      "days": [
+        "D1"
+      ],
+      "stem": "目前来说，解决数据集成的主要难题的是异构性和____。",
+      "answer": "分布性",
+      "acceptedAnswers": [
+        "分布性",
+        "分布式",
+        "分布"
+      ],
+      "explanation": "多源数据集成面临的两大核心技术难题是各数据源的异构性和物理上的分布性（部分教材亦称自治性）。"
+    },
+    {
+      "id": "fb-040",
+      "type": "fill",
+      "topic": "Linux基础",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "Linux 中创建目录的指令是____。",
+      "answer": "mkdir",
+      "acceptedAnswers": [
+        "mkdir"
+      ],
+      "explanation": "Linux 中创建新目录的标准命令为 `mkdir`（make directory）。"
+    },
+    {
+      "id": "fb-041",
+      "type": "fill",
+      "topic": "MapReduce",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "MapReduce 是一种____，用于大数据计算，它屏蔽了分布式计算框架细节，将计算抽象成 Map 和 Reduce 两部分。",
+      "answer": "编程模型",
+      "acceptedAnswers": [
+        "编程模型",
+        "分布式编程模型",
+        "并行编程模型",
+        "计算模型",
+        "分布式计算框架",
+        "编程框架"
+      ],
+      "explanation": "教材第 2 章（P32）原文：“MapReduce 是一种编程模型，用于大规模数据集（大于 1 TB）的并行运算”（亦可答“分布式编程模型”或“并行编程模型”）。"
+    },
+    {
+      "id": "fb-042",
+      "type": "fill",
+      "topic": "MapReduce",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "____函数的输入来自于分布式文件系统的文件块，这些文件块的格式是任意的，可以是文档，也可以是二进制格式的。",
+      "answer": "Map",
+      "acceptedAnswers": [
+        "Map",
+        "map"
+      ],
+      "explanation": "Map 函数直接接收来自 HDFS 文件分片的数据块输入，将其转化为中间 `<key, value>` 键值对。"
+    },
+    {
+      "id": "fb-043",
+      "type": "fill",
+      "topic": "MapReduce",
+      "days": [
+        "D1",
+        "D2"
+      ],
+      "stem": "____过程是 MapReduce 整个工作流程的核心环节，理解它对于理解 MapReduce 流程至关重要。",
+      "answer": "Shuffle",
+      "acceptedAnswers": [
+        "Shuffle",
+        "shuffle"
+      ],
+      "explanation": "Shuffle（混洗/洗牌）过程连接 Map 输出与 Reduce 输入，负责分区、排序、溢写与合并，是 MapReduce 工作流的核心环节。"
+    },
+    {
+      "id": "fb-044",
+      "type": "fill",
+      "topic": "NoSQL与分布式数据库",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "NoSQL 是一种____、分布式、不遵循 ACID、不提供 SQL 功能的数据库。",
+      "answer": "非关系型",
+      "acceptedAnswers": [
+        "非关系型",
+        "非关系型的",
+        "非关系"
+      ],
+      "explanation": "NoSQL（Not Only SQL）指非关系型、分布式、通常不保证严格 ACID 且不提供传统 SQL 功能的数据库。"
+    },
+    {
+      "id": "fb-045",
+      "type": "fill",
+      "topic": "HBase",
+      "days": [
+        "D1",
+        "D2"
+      ],
+      "stem": "NoSQL 数据库主要有四大类型：____、文档存储数据库、列式存储数据库及图形存储数据库。",
+      "answer": "键值存储数据库",
+      "acceptedAnswers": [
+        "键值存储数据库",
+        "键值数据库",
+        "键值存储",
+        "Key-Value数据库"
+      ],
+      "explanation": "NoSQL 四大经典类型为：键值存储数据库、文档存储数据库、列式存储数据库和图形存储数据库（教材第 5 章 P103 简称为键值、列族、文档和图数据库）。"
+    },
+    {
+      "id": "fb-046",
+      "type": "fill",
+      "topic": "NoSQL与分布式数据库",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "NoSQL 理论的基础是由____、BASE 理论以及最终一致性奠定的。",
+      "answer": "CAP 理论",
+      "acceptedAnswers": [
+        "CAP 理论",
+        "CAP理论",
+        "CAP"
+      ],
+      "explanation": "教材第 5 章（P105）原文：NoSQL 的三大基石包括 CAP、BASE 和最终一致性（填 CAP 或 CAP 理论均可）。"
+    },
+    {
+      "id": "fb-047",
+      "type": "fill",
+      "topic": "NoSQL与分布式数据库",
+      "days": [
+        "D1",
+        "D3"
+      ],
+      "stem": "键值对存储数据库结构式是用____函数来实现键到值的映射。",
+      "answer": "哈希",
+      "acceptedAnswers": [
+        "哈希",
+        "Hash",
+        "散列"
+      ],
+      "explanation": "键值数据库利用哈希（Hash / 散列）函数计算键的存储位置，实现键到值的 O(1) 级快速映射。"
+    },
+    {
+      "id": "fb-048",
+      "type": "fill",
+      "topic": "NoSQL与分布式数据库",
+      "days": [
+        "D1",
+        "D3"
+      ],
+      "stem": "适应于大数据存储的分布式数据库应具有高可扩展、____、高可用三方面特征。",
+      "answer": "高性能（或高并发）",
+      "acceptedAnswers": [
+        "高性能",
+        "高并发",
+        "高性能（或高并发）",
+        "高性能/高并发"
+      ],
+      "explanation": "面向大数据存储的分布式数据库应具备高可扩展、高性能（高并发）和高可用三方面核心特征。"
+    },
+    {
+      "id": "fb-049",
+      "type": "fill",
+      "topic": "NoSQL与分布式数据库",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "分布式数据库提供____，能够实现对数据的冗余备份，保证数据和服务的高度可靠性。",
+      "answer": "数据复制机制",
+      "acceptedAnswers": [
+        "数据复制机制",
+        "数据复制",
+        "副本机制",
+        "多副本机制",
+        "冗余复制机制"
+      ],
+      "explanation": "分布式数据库通过数据复制（多副本）机制实现数据冗余备份，确保单点故障时数据不丢失、服务不中断。"
+    },
+    {
+      "id": "fb-050",
+      "type": "fill",
+      "topic": "NoSQL与分布式数据库",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "分布式数据库能及时响应大规模用户的____请求。",
+      "answer": "并发",
+      "acceptedAnswers": [
+        "并发",
+        "高并发",
+        "并发访问",
+        "读写"
+      ],
+      "explanation": "分布式数据库通过数据分片与多节点并行处理，能够及时响应大规模用户的高并发访问请求。"
+    },
+    {
+      "id": "fb-051",
+      "type": "fill",
+      "topic": "HDFS",
+      "days": [
+        "D2"
+      ],
+      "stem": "HDFS 是____体系中数据存储管理的基础，它是一个高度容错的系统，能检测和应对硬件故障，用于在低成本的通用硬件上运行。",
+      "answer": "Hadoop",
+      "acceptedAnswers": [
+        "Hadoop"
+      ],
+      "explanation": "HDFS 是 Hadoop 生态体系中负责底层分布式数据存储管理的基础组件。"
+    },
+    {
+      "id": "fb-052",
+      "type": "fill",
+      "topic": "HDFS",
+      "days": [
+        "D2",
+        "D3"
+      ],
+      "stem": "____是 Hadoop 核心子项目，为 Hadoop 提供了一个综合性的文件系统抽象，并实现了多类文件系统的接口。",
+      "answer": "HDFS",
+      "acceptedAnswers": [
+        "HDFS",
+        "Hadoop分布式文件系统"
+      ],
+      "explanation": "HDFS 作为 Hadoop 核心子项目提供了综合文件系统抽象（`FileSystem`），并支持多类文件系统接口接入。"
+    },
+    {
+      "id": "fb-053",
+      "type": "fill",
+      "topic": "HDFS",
+      "days": [
+        "D2"
+      ],
+      "stem": "HDFS 不适合低延迟的____、无法高效地存储大量小文件、不支持多用户写入以及任意修改文件。",
+      "answer": "数据访问",
+      "acceptedAnswers": [
+        "数据访问",
+        "数据存取",
+        "访问"
+      ],
+      "explanation": "教材第 3 章（P49）原文列出 HDFS 局限性第一条即“不适合低延迟数据访问”。"
+    },
+    {
+      "id": "fb-054",
+      "type": "fill",
+      "topic": "HDFS",
+      "days": [
+        "D2",
+        "D3"
+      ],
+      "stem": "HDFS 能够在出错的情况下保证数据存储的可靠性。常见的出错情况包括____、名称节点出错和数据本身出错。",
+      "answer": "数据节点出错",
+      "acceptedAnswers": [
+        "数据节点出错",
+        "DataNode出错",
+        "数据节点故障"
+      ],
+      "explanation": "教材第 3 章 3.5.3 节（P56）原文将 HDFS 常见出错情形归纳为：名称节点出错、数据节点出错和数据出错。"
+    },
+    {
+      "id": "fb-055",
+      "type": "fill",
+      "topic": "HDFS",
+      "days": [
+        "D2",
+        "D3"
+      ],
+      "stem": "____的目的是帮助 NameNode 合并编辑日志，减少 NameNode 的负担和冷启动时的加载时间。",
+      "answer": "SecondaryNameNode",
+      "acceptedAnswers": [
+        "SecondaryNameNode",
+        "第二名称节点",
+        "Secondary NameNode",
+        "SNN"
+      ],
+      "explanation": "SecondaryNameNode 定期拉取并合并 FsImage 与 EditLog 生成检查点，有效降低 NameNode 冷启动加载耗时。"
+    },
+    {
+      "id": "fb-056",
+      "type": "fill",
+      "topic": "HDFS",
+      "days": [
+        "D2"
+      ],
+      "stem": "HDFS 有一种特殊状态，在这种状态下，HDFS 只接受读数据请求，不能对文件进行写、删除等操作，这种状态叫____。",
+      "answer": "安全模式",
+      "acceptedAnswers": [
+        "安全模式",
+        "SafeMode",
+        "safemode"
+      ],
+      "explanation": "安全模式（SafeMode）是 HDFS 启动时的只读保护状态，确保数据块副本完整后再对外提供写服务。"
+    },
+    {
+      "id": "fb-057",
+      "type": "fill",
+      "topic": "HDFS",
+      "days": [
+        "D2"
+      ],
+      "stem": "HDFS 操作中，文件权限修改使用格式：`hadoop fs -____ 权限选项 目录或者文件`",
+      "answer": "chmod",
+      "acceptedAnswers": [
+        "chmod"
+      ],
+      "explanation": "HDFS Shell 沿用 Linux 风格，使用 `hadoop fs -chmod` 修改文件或目录的访问权限。"
+    },
+    {
+      "id": "fb-058",
+      "type": "fill",
+      "topic": "HBase",
+      "days": [
+        "D2"
+      ],
+      "stem": "____数据库采用分区存储，一个大的表会被分拆为许多个 Region，这些 Region 会被分发到不同的服务器上实现分布式存储。",
+      "answer": "HBase",
+      "acceptedAnswers": [
+        "HBase",
+        "Hbase",
+        "hbase"
+      ],
+      "explanation": "HBase 按 RowKey 范围将大表水平切分为多个 Region，并交由多台 RegionServer 分布式存储与服务。"
+    },
+    {
+      "id": "fb-059",
+      "type": "fill",
+      "topic": "HBase",
+      "days": [
+        "D2"
+      ],
+      "stem": "HBase 利用 Hadoop HDFS 作为其文件存储系统，并利用 Hadoop MapReduce 来处理 HBase 中的海量数据，利用____提供协同服务。",
+      "answer": "ZooKeeper",
+      "acceptedAnswers": [
+        "ZooKeeper",
+        "Zookeeper",
+        "zookeeper"
+      ],
+      "explanation": "ZooKeeper 负责 HBase 的 Master 选举、RegionServer 状态监控及元数据根表寻址等协同服务。"
+    },
+    {
+      "id": "fb-060",
+      "type": "fill",
+      "topic": "Hive与数据仓库",
+      "days": [
+        "D2"
+      ],
+      "stem": "____是基于 Hadoop 的一个数据仓库工具，最初用于解决海量结构化日志数据的统计问题。",
+      "answer": "Hive",
+      "acceptedAnswers": [
+        "Hive",
+        "hive"
+      ],
+      "explanation": "Apache Hive 最初由 Facebook 开源，用于解决 Hadoop 上大规模结构化日志的统计查询。"
+    },
+    {
+      "id": "fb-061",
+      "type": "fill",
+      "topic": "Hive与数据仓库",
+      "days": [
+        "D2",
+        "D3"
+      ],
+      "stem": "将下列 hive 命令补充完整，创建数据库的同时，给数据库添加注释：`create database testdb ____ 'This is a test database';`",
+      "answer": "comment",
+      "acceptedAnswers": [
+        "comment"
+      ],
+      "explanation": "Hive DDL 中使用 `comment '注释文本'` 子句为数据库、表或字段添加注释信息。"
+    },
+    {
+      "id": "fb-062",
+      "type": "fill",
+      "topic": "Hive与数据仓库",
+      "days": [
+        "D2"
+      ],
+      "stem": "Hive 中查看库 test 的详细属性信息的语句是：`____ database extended test;`",
+      "answer": "describe",
+      "acceptedAnswers": [
+        "describe",
+        "desc"
+      ],
+      "explanation": "Hive 使用 `describe database extended <库名>;`（可简写为 `desc`）查看数据库的详细元数据属性。"
+    },
+    {
+      "id": "fb-063",
+      "type": "fill",
+      "topic": "Hive与数据仓库",
+      "days": [
+        "D2"
+      ],
+      "stem": "将下列 hive 命令补充完整，创建分区表：",
+      "answer": "partitioned",
+      "acceptedAnswers": [
+        "partitioned"
+      ],
+      "explanation": "Hive 创建分区表时需在列定义之后使用 `partitioned by (分区字段 类型)` 指定分区列。",
+      "code": "create table if not exists t(\nid int,\nname string,\ngender string,\nage int\n)____ by (depart string);"
+    },
+    {
+      "id": "fb-064",
+      "type": "fill",
+      "topic": "Hive与数据仓库",
+      "days": [
+        "D2"
+      ],
+      "stem": "查询表 array_test 的 array 数据类型字段 score 的长度的语句是：`select ____(score) from array_test;`",
+      "answer": "size",
+      "acceptedAnswers": [
+        "size"
+      ],
+      "explanation": "Hive 内置集合函数 `size(array/map)` 用于返回数组或映射类型的元素个数（长度）。"
+    },
+    {
+      "id": "fb-065",
+      "type": "fill",
+      "topic": "Hive与数据仓库",
+      "days": [
+        "D2"
+      ],
+      "stem": "数据立方体由维和____定义。",
+      "answer": "事实",
+      "acceptedAnswers": [
+        "事实",
+        "事实表"
+      ],
+      "explanation": "在多维数据模型中，数据立方体（Data Cube）由“维（Dimension）”和“事实（Fact）”两大核心要素共同定义。"
+    },
+    {
+      "id": "fb-066",
+      "type": "fill",
+      "topic": "Hive与数据仓库",
+      "days": [
+        "D2",
+        "D3"
+      ],
+      "stem": "____是指选择维中特定区间的数据或者某批特定值进行分析。",
+      "answer": "切片（或切块）",
+      "acceptedAnswers": [
+        "切片",
+        "切块",
+        "切片（或切块）",
+        "切片/切块"
+      ],
+      "explanation": "OLAP 教材常见表述：在维上选定特定值/区间获取子集分析称为切片（单维）或切块（多维区间/多值），部分教材题库标准答案为“切片”。"
+    },
+    {
+      "id": "fb-067",
+      "type": "fill",
+      "topic": "Hadoop与YARN",
+      "days": [
+        "D2"
+      ],
+      "stem": "YARN 架构中整个集群同一时间提供服务的 ResourceManager 有____个，负责集群资源的统一管理和调度。",
+      "answer": "1",
+      "acceptedAnswers": [
+        "1",
+        "一"
+      ],
+      "explanation": "即便配置了 YARN HA 主备容错，同一时刻集群中处于 Active 状态对外提供服务的 ResourceManager 只有 1 个。"
+    },
+    {
+      "id": "fb-068",
+      "type": "fill",
+      "topic": "大数据概述",
+      "days": [
+        "D2",
+        "D3"
+      ],
+      "stem": "大数据的来源包括____、实时数据、探测数据、传感器数据。",
+      "answer": "互联网数据",
+      "acceptedAnswers": [
+        "互联网数据",
+        "互联网",
+        "网络数据"
+      ],
+      "explanation": "大数据来源广泛，典型教材归纳为互联网数据（含社交/网页/交易数据）、实时数据、探测数据与传感器数据。"
+    },
+    {
+      "id": "fb-069",
+      "type": "fill",
+      "topic": "HDFS",
+      "days": [
+        "D3"
+      ],
+      "stem": "HDFS 中的 block 默认保存____份。",
+      "answer": "3",
+      "acceptedAnswers": [
+        "3",
+        "三"
+      ],
+      "explanation": "教材第 3 章（P55）原文：“HDFS 默认的冗余复制因子是 3，每一个文件块会被同时保存到 3 个地方。”"
+    },
+    {
+      "id": "fb-070",
+      "type": "fill",
+      "topic": "HBase",
+      "days": [
+        "D3"
+      ],
+      "stem": "____是 Hbase 中最核心的模块，主要负责响应用户 I/O 请求，向 HDFS 文件系统中读写文件。",
+      "answer": "Region 服务器",
+      "acceptedAnswers": [
+        "Region 服务器",
+        "Region服务器",
+        "RegionServer",
+        "HRegionServer"
+      ],
+      "explanation": "教材第 4 章（P79）原文：“Region 服务器是 HBase 中最核心的模块，负责维护分配给自己的 Region，并响应用户的读写请求”（亦可答 RegionServer）。"
+    },
+    {
+      "id": "fb-071",
+      "type": "fill",
+      "topic": "Hive与数据仓库",
+      "days": [
+        "D3"
+      ],
+      "stem": "hive 中可以使用____函数拼接字符串。",
+      "answer": "concat",
+      "acceptedAnswers": [
+        "concat",
+        "concat_ws"
+      ],
+      "explanation": "Hive 内置字符串函数 `concat(str1, str2, ...)` 用于将多个字符串拼接成一个字符串（带分隔符可用 `concat_ws`）。"
+    },
+    {
+      "id": "fb-072",
+      "type": "fill",
+      "topic": "Hive与数据仓库",
+      "days": [
+        "D3"
+      ],
+      "stem": "将下列命令补充完整，查看出错原因，并执行删除操作：`drop database testdb ____;`",
+      "answer": "cascade",
+      "acceptedAnswers": [
+        "cascade"
+      ],
+      "explanation": "教材第 9 章（P186）原文：“删除数据库 hive，加上 cascade 关键字，可以删除当前数据库和该数据库中的表”，默认 `restrict` 无法删除非空库。"
+    },
+    {
+      "id": "fb-073",
+      "type": "fill",
+      "topic": "Hive与数据仓库",
+      "days": [
+        "D3"
+      ],
+      "stem": "将下列 hive 命令补充完整，设置参数：`____ hive.exec.dynamic.partition=true;`",
+      "answer": "set",
+      "acceptedAnswers": [
+        "set"
+      ],
+      "explanation": "Hive 中通过 `set 参数名=参数值;` 命令在当前会话中动态配置或开启参数（如动态分区）。"
+    },
+    {
+      "id": "fb-074",
+      "type": "fill",
+      "topic": "Hive与数据仓库",
+      "days": [
+        "D3"
+      ],
+      "stem": "Hive 中将表 stu 导出到 hdfs 的语句是：`____ table stu to '/hive/stu';`",
+      "answer": "export",
+      "acceptedAnswers": [
+        "export"
+      ],
+      "explanation": "Hive 中使用 `export table 表名 to 'HDFS路径';` 将表的数据与元数据一并导出到指定 HDFS 目录。"
+    },
+    {
+      "id": "fb-075",
+      "type": "fill",
+      "topic": "Hive与数据仓库",
+      "days": [
+        "D3"
+      ],
+      "stem": "____是数据仓库的数据来源，含外部数据、现有业务系统和文档资料等。",
+      "answer": "数据源",
+      "acceptedAnswers": [
+        "数据源",
+        "数据来源"
+      ],
+      "explanation": "教材第 9 章（P172）原文：“（1）数据源：数据仓库的数据来源，包括外部数据、现有业务（OLTP，联机事务处理）系统和文档资料等。”"
+    },
+    {
+      "id": "fb-076",
+      "type": "fill",
+      "topic": "Hive与数据仓库",
+      "days": [
+        "D3"
+      ],
+      "stem": "操作性数据库的主要任务是执行联机事务和查询处理，这种系统的英文缩写为____。",
+      "answer": "OLTP",
+      "acceptedAnswers": [
+        "OLTP"
+      ],
+      "explanation": "教材第 9 章（P172）原文：现有业务操作型数据库系统即联机事务处理系统，英文缩写为 OLTP（On-Line Transaction Processing）。"
+    },
+    {
+      "id": "fb-077",
+      "type": "fill",
+      "topic": "Hive与数据仓库",
+      "days": [
+        "D3"
+      ],
+      "stem": "____是按照一定数据结构来组织、存储和管理数据的数据集合。",
+      "answer": "数据库",
+      "acceptedAnswers": [
+        "数据库",
+        "Database"
+      ],
+      "explanation": "数据库（Database）的标准定义：按照一定数据结构来组织、存储和管理数据的数据集合。"
+    },
+    {
+      "id": "tf-001",
+      "type": "tf",
+      "topic": "HDFS",
+      "days": [
+        "D1"
+      ],
+      "stem": "Hadoop 实现了一个分布式文件系统，简称 HDFS。",
+      "answer": true,
+      "answerLabel": "√",
+      "explanation": "Hadoop 生态中实现的分布式文件系统简称 HDFS（Hadoop Distributed File System）。"
+    },
+    {
+      "id": "tf-002",
+      "type": "tf",
+      "topic": "HDFS",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "HDFS 通过集群扩展能力可以存储大于网络中任意一个磁盘容量的任意大小文件。",
+      "answer": true,
+      "answerLabel": "√",
+      "explanation": "HDFS 将大文件切分为多个数据块分布存储在集群多台机器上，因此可存储远超单个磁盘容量的超大文件。"
+    },
+    {
+      "id": "tf-003",
+      "type": "tf",
+      "topic": "HDFS",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "HDFS 既适合超大数据集存储，也适合小数据集的存储。",
+      "answer": false,
+      "answerLabel": "×",
+      "explanation": "HDFS 适合超大数据集存储，但不适合大量小文件存储，过多小文件会耗尽 NameNode 内存。"
+    },
+    {
+      "id": "tf-004",
+      "type": "tf",
+      "topic": "HDFS",
+      "days": [
+        "D1",
+        "D2"
+      ],
+      "stem": "HDFS 以流的形式访问文件系统中的数据。",
+      "answer": true,
+      "answerLabel": "√",
+      "explanation": "HDFS 面向批处理任务设计，以高吞吐量的流式数据访问模式读取文件系统中的数据。"
+    },
+    {
+      "id": "tf-005",
+      "type": "tf",
+      "topic": "HDFS",
+      "days": [
+        "D1",
+        "D3"
+      ],
+      "stem": "HDFS 文件系统不支持流式数据访问。",
+      "answer": false,
+      "answerLabel": "×",
+      "explanation": "与第 4 题相反，HDFS 支持并专门优化了流式数据访问模式。"
+    },
+    {
+      "id": "tf-006",
+      "type": "tf",
+      "topic": "HDFS",
+      "days": [
+        "D1"
+      ],
+      "stem": "Hadoop 支持数据的随机读写。",
+      "answer": false,
+      "answerLabel": "×",
+      "explanation": "HDFS 遵循“一次写入、多次顺序读取”原则，不支持对文件任意位置的随机写入和修改。"
+    },
+    {
+      "id": "tf-007",
+      "type": "tf",
+      "topic": "HDFS",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "客户端是用户操作 HDFS 最常用的方式，HDFS 在部署时都提供了客户端。",
+      "answer": true,
+      "answerLabel": "√",
+      "explanation": "客户端（Client）是用户访问和操作 HDFS 最常用的方式，部署 HDFS 时均会提供命令行及 API 客户端。"
+    },
+    {
+      "id": "tf-008",
+      "type": "tf",
+      "topic": "HDFS",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "Client 端上传文件时将文件切分为 Block，依次上传。",
+      "answer": true,
+      "answerLabel": "√",
+      "explanation": "客户端上传文件时，在本地按 Block 大小切分文件，并向 NameNode 请求节点列表后逐块流水线上传。"
+    },
+    {
+      "id": "tf-009",
+      "type": "tf",
+      "topic": "HDFS",
+      "days": [
+        "D1",
+        "D2"
+      ],
+      "stem": "数据块是磁盘进行数据读/写操作的最小单元。",
+      "answer": true,
+      "answerLabel": "√",
+      "explanation": "教材原话：磁盘有块的概念，块是磁盘进行数据读/写操作的最小单元，HDFS 借鉴此概念抽象出更大的数据块。"
+    },
+    {
+      "id": "tf-010",
+      "type": "tf",
+      "topic": "HDFS",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "HDFS 集群开始启动时，其处于安全模式，可以进行读操作，不能进行写操作。",
+      "answer": true,
+      "answerLabel": "√",
+      "explanation": "HDFS 启动初期自动进入安全模式（SafeMode），此时仅允许读操作、禁止写与修改操作，待副本数达标后自动退出。"
+    },
+    {
+      "id": "tf-011",
+      "type": "tf",
+      "topic": "HDFS",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "FsImage 用于维护文件系统树以及文件树中所有的文件和文件夹的元数据。",
+      "answer": true,
+      "answerLabel": "√",
+      "explanation": "FsImage（命名空间镜像文件）完整记录了 HDFS 目录树结构以及所有文件、目录的元数据。"
+    },
+    {
+      "id": "tf-012",
+      "type": "tf",
+      "topic": "HDFS",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "在分布式文件系统 HDFS 中，名称节点负责管理 HDFS 的元数据，这些元数据被保存在磁盘中。",
+      "answer": false,
+      "answerLabel": "×",
+      "explanation": "教材第 3 章（P49）原文：“HDFS 采用名称节点来管理文件系统的元数据，这些元数据被保存在内存中”，而非直接保存在磁盘中供检索。"
+    },
+    {
+      "id": "tf-013",
+      "type": "tf",
+      "topic": "HDFS",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "NameNode 本地磁盘保存了 Block 的位置信息。",
+      "answer": false,
+      "answerLabel": "×",
+      "explanation": "教材第 3 章（P50）原文：“名称节点记录了每个文件中各个块所在的数据节点的位置信息，但是并不持久化地存储这些信息，而是在系统每次启动时扫描所有数据节点并重构。”"
+    },
+    {
+      "id": "tf-014",
+      "type": "tf",
+      "topic": "HDFS",
+      "days": [
+        "D1"
+      ],
+      "stem": "NameNode 负责管理元数据信息 metadata，client 端每次读写请求，它都会从磁盘（内存）中读取或会写入 metadata 信息并反馈给 client 端。",
+      "answer": true,
+      "answerLabel": "√",
+      "explanation": "NameNode 在内存中统一管理元数据 metadata，客户端每次读写均先与 NameNode 交互获取或更新元数据。"
+    },
+    {
+      "id": "tf-015",
+      "type": "tf",
+      "topic": "HDFS",
+      "days": [
+        "D1"
+      ],
+      "stem": "Secondary NameNode 是 HDFS 架构中的一个组成部分，它是用来保存名称节点中对 HDFS 元数据信息的备份，并减少名称节点重启的时间。",
+      "answer": true,
+      "answerLabel": "√",
+      "explanation": "Secondary NameNode 定期拉取并合并 FsImage 与 EditLog，保留元数据检查点备份并有效减少 NameNode 重启时间。"
+    },
+    {
+      "id": "tf-016",
+      "type": "tf",
+      "topic": "HDFS",
+      "days": [
+        "D1",
+        "D3"
+      ],
+      "stem": "SecondaryNameNode 应与 NameNode 部署到一个节点。",
+      "answer": false,
+      "answerLabel": "×",
+      "explanation": "SecondaryNameNode 应与 NameNode 部署在独立的不同节点上，以避免资源争抢和同机故障风险。"
+    },
+    {
+      "id": "tf-017",
+      "type": "tf",
+      "topic": "HDFS",
+      "days": [
+        "D1"
+      ],
+      "stem": "如果 NameNode 意外终止，SecondaryNameNode 会接替它使集群继续工作。",
+      "answer": false,
+      "answerLabel": "×",
+      "explanation": "SecondaryNameNode 仅做元数据合并备份，不是热备节点，NameNode 宕机时它无法自动接管集群服务（需依赖 HDFS HA）。"
+    },
+    {
+      "id": "tf-018",
+      "type": "tf",
+      "topic": "HDFS",
+      "days": [
+        "D1",
+        "D2"
+      ],
+      "stem": "HDFS 系统的机架感知策略的优势是防止由于某个机架失效导致数据丢失，并允许读取数据时充分利用多个机架的带宽。",
+      "answer": true,
+      "answerLabel": "√",
+      "explanation": "机架感知策略将副本分布在不同机架上，既能防范单机架断电/故障导致数据丢失，又可在读取时并行利用多机架带宽。"
+    },
+    {
+      "id": "tf-019",
+      "type": "tf",
+      "topic": "HDFS",
+      "days": [
+        "D1",
+        "D3"
+      ],
+      "stem": "HDFS 采用机架感知技术来改进数据的可靠性、可用性和网络带宽的利用率。",
+      "answer": true,
+      "answerLabel": "√",
+      "explanation": "机架感知技术综合兼顾了数据可靠性、可用性与跨机架网络带宽利用率。"
+    },
+    {
+      "id": "tf-020",
+      "type": "tf",
+      "topic": "HBase",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "HBase 是一套高性能的分布式数据集群，必须在大型机或者高性能的服务器上进行搭建。",
+      "answer": false,
+      "answerLabel": "×",
+      "explanation": "HBase 构建于普通廉价商用 PC 服务器集群之上，无需依赖昂贵的大型机或高端专用服务器。"
+    },
+    {
+      "id": "tf-021",
+      "type": "tf",
+      "topic": "HBase",
+      "days": [
+        "D1",
+        "D2"
+      ],
+      "stem": "HBase 允许创建空表，不需要建立列族。",
+      "answer": false,
+      "answerLabel": "×",
+      "explanation": "在 HBase 中创建表时必须至少指定一个列族（Column Family），不允许创建不含列族的空表。"
+    },
+    {
+      "id": "tf-022",
+      "type": "tf",
+      "topic": "HBase",
+      "days": [
+        "D1",
+        "D3"
+      ],
+      "stem": "使用 delete 命令将 HBase 中的一张表进行删除操作。",
+      "answer": false,
+      "answerLabel": "×",
+      "explanation": "删除 HBase 整张表应先执行 `disable '表名'` 再执行 `drop '表名'`；`delete` 仅用于删除指定单元格数据。"
+    },
+    {
+      "id": "tf-023",
+      "type": "tf",
+      "topic": "Hive与数据仓库",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "数据库是按照一定数据结构来组织、存储和管理数据的数据集合。",
+      "answer": true,
+      "answerLabel": "√",
+      "explanation": "数据库即按一定数据结构组织、存储和管理数据的集合，定义准确。"
+    },
+    {
+      "id": "tf-024",
+      "type": "tf",
+      "topic": "Hive与数据仓库",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "数据库和数据仓库在概念上有很多相似之处，本质上没有差别。",
+      "answer": false,
+      "answerLabel": "×",
+      "explanation": "数据库面向联机事务处理（OLTP），数据仓库面向主题和联机分析处理（OLAP），二者在设计目标和数据结构上有本质区别。"
+    },
+    {
+      "id": "tf-025",
+      "type": "tf",
+      "topic": "Hive与数据仓库",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "数据仓库设计尽量避免冗余以维持高效快速的存取，数据库往往有意引入冗余。",
+      "answer": false,
+      "answerLabel": "×",
+      "explanation": "表述正好相反：操作型数据库遵循范式尽量避免冗余，而数据仓库为提升复杂分析查询速度往往有意引入数据冗余。"
+    },
+    {
+      "id": "tf-026",
+      "type": "tf",
+      "topic": "Hive与数据仓库",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "一般来说，维是透视图或是一个组织想要记录的实体。",
+      "answer": true,
+      "answerLabel": "√",
+      "explanation": "在多维数据模型中，维（Dimension）即观察数据的角度/透视图，代表组织希望记录的业务实体（如时间、地点、产品）。"
+    },
+    {
+      "id": "tf-027",
+      "type": "tf",
+      "topic": "Hive与数据仓库",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "在通常情况下，多维数据模型会围绕某个主题来构建，该中心主题被称为事实，事实是用数值来度量的。",
+      "answer": true,
+      "answerLabel": "√",
+      "explanation": "多维数据模型围绕特定主题构建，主题的核心称为事实（Fact），通常由可聚合的数值型度量（Measure）构成。"
+    },
+    {
+      "id": "tf-028",
+      "type": "tf",
+      "topic": "Hadoop与YARN",
+      "days": [
+        "D1",
+        "D3"
+      ],
+      "stem": "在完全分布式模式下，Hadoop 守护进程运行在本地机器上，模拟一个小规模的集群，在一台主机上模拟多主机。",
+      "answer": false,
+      "answerLabel": "×",
+      "explanation": "在一台本地主机上运行所有守护进程模拟小集群属于“伪分布式模式”，完全分布式模式运行在多台独立物理/虚拟节点上。"
+    },
+    {
+      "id": "tf-029",
+      "type": "tf",
+      "topic": "MapReduce",
+      "days": [
+        "D1"
+      ],
+      "stem": "YARN 是负责集群资源调度管理的组件。不同的计算框架统一运行在 YARN 框架之上。",
+      "answer": true,
+      "answerLabel": "√",
+      "explanation": "YARN 是 Hadoop 2.x 引入的统一集群资源管理与调度框架，MapReduce、Spark、Flink 等多种计算框架均可运行其上。"
+    },
+    {
+      "id": "tf-030",
+      "type": "tf",
+      "topic": "MapReduce",
+      "days": [
+        "D1",
+        "D2"
+      ],
+      "stem": "Hadoop 可以很好地解决大规模数据的离线批量处理问题，但是，受限于 Hadoop MapReduce 编程框架的高延迟数据处理机制，使得 Hadoop 无法满足大规模数据实时处理应用的需求上。",
+      "answer": true,
+      "answerLabel": "√",
+      "explanation": "MapReduce 批处理框架中间结果落盘、调度延迟高，擅长离线批处理但无法满足毫秒/秒级实时计算需求。"
+    },
+    {
+      "id": "tf-031",
+      "type": "tf",
+      "topic": "大数据概述",
+      "days": [
+        "D1",
+        "D2"
+      ],
+      "stem": "在大数据框架中，批处理系统一般不适用于对延时要示较高的场景。",
+      "answer": true,
+      "answerLabel": "√",
+      "explanation": "批处理系统追求高吞吐量，处理周期较长，一般不适用于对响应延时要求苛刻的在线实时场景。"
+    },
+    {
+      "id": "tf-032",
+      "type": "tf",
+      "topic": "HDFS",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "磁盘 IO 通常是集群的最主要瓶颈。",
+      "answer": true,
+      "answerLabel": "√",
+      "explanation": "大数据集群处理海量数据时，磁盘顺序/随机 I/O 速度远低于内存与 CPU 运算速度，通常是系统最主要的性能瓶颈。"
+    },
+    {
+      "id": "tf-033",
+      "type": "tf",
+      "topic": "MapReduce",
+      "days": [
+        "D1",
+        "D3"
+      ],
+      "stem": "分布式计算是相对于集中式计算而言的，将需要进行大量计算的项目数据分割成小块，由分布式系统中多台计算机节点分别计算，再合并计算结果并得出统一数据结论。",
+      "answer": true,
+      "answerLabel": "√",
+      "explanation": "分布式计算的核心思想即“分而治之”，拆分任务交由多节点并行计算后再汇总合并得出统一结论。"
+    },
+    {
+      "id": "tf-034",
+      "type": "tf",
+      "topic": "大数据概述",
+      "days": [
+        "D1",
+        "D3"
+      ],
+      "stem": "大数据的 4V 特征中的 Volume 指的是价值密度低。",
+      "answer": false,
+      "answerLabel": "×",
+      "explanation": "4V 中 Volume 指数据规模大（体量大），价值密度低对应的是 Value。"
+    },
+    {
+      "id": "tf-035",
+      "type": "tf",
+      "topic": "大数据概述",
+      "days": [
+        "D1"
+      ],
+      "stem": "大数据的核心思想就是用规模剧增来改变现状。",
+      "answer": true,
+      "answerLabel": "√",
+      "explanation": "《大数据时代》核心观点：大数据的核心思想就是通过数据规模的剧增实现从量变到质变，进而改变现状。"
+    },
+    {
+      "id": "tf-036",
+      "type": "tf",
+      "topic": "大数据概述",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "大数据本质上只是一场技术变革。",
+      "answer": false,
+      "answerLabel": "×",
+      "explanation": "大数据不仅是一场信息技术变革，更是一场深刻的思维方式变革、商业模式变革与社会管理变革。"
+    },
+    {
+      "id": "tf-037",
+      "type": "tf",
+      "topic": "大数据概述",
+      "days": [
+        "D1",
+        "D2"
+      ],
+      "stem": "大数据思维，是指一种意识，认为公开的数据一旦处理得当就能为千百万人急需解决的问题提供答案。",
+      "answer": true,
+      "answerLabel": "√",
+      "explanation": "该表述为大数据思维的经典定义，强调借助公开海量数据的合理处理挖掘决策价值。"
+    },
+    {
+      "id": "tf-038",
+      "type": "tf",
+      "topic": "大数据概述",
+      "days": [
+        "D1",
+        "D3"
+      ],
+      "stem": "对于大型、中等、小型规模的公司而言，大数据对中等规模的公司帮助最大。",
+      "answer": false,
+      "answerLabel": "×",
+      "explanation": "大数据对大、中、小型企业均能创造不同维度的价值，不能片面断言仅对中等规模公司帮助最大。"
+    },
+    {
+      "id": "tf-039",
+      "type": "tf",
+      "topic": "大数据概述",
+      "days": [
+        "D1",
+        "D2"
+      ],
+      "stem": "在产业发展领域，大数据加速了产业优化升级的步伐。",
+      "answer": true,
+      "answerLabel": "√",
+      "explanation": "大数据与传统产业深度融合，有效推动了生产智能化、决策精准化与产业结构优化升级。"
+    },
+    {
+      "id": "tf-040",
+      "type": "tf",
+      "topic": "Linux基础",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "Linux 系统中可用 cdr 指令切换目录。",
+      "answer": false,
+      "answerLabel": "×",
+      "explanation": "Linux 中切换当前工作目录的指令是 `cd`（change directory），不存在 `cdr` 指令。"
+    },
+    {
+      "id": "tf-041",
+      "type": "tf",
+      "topic": "Linux基础",
+      "days": [
+        "D1",
+        "D3"
+      ],
+      "stem": "Linux 系统中创建文件的指令是 mkdir。",
+      "answer": false,
+      "answerLabel": "×",
+      "explanation": "`mkdir` 用于创建目录；在 Linux 中创建空文件常用 `touch` 指令。"
+    },
+    {
+      "id": "tf-042",
+      "type": "tf",
+      "topic": "Linux基础",
+      "days": [
+        "D1",
+        "D2"
+      ],
+      "stem": "Linux 系统中可用 cp 指令复制文件或目录。",
+      "answer": true,
+      "answerLabel": "√",
+      "explanation": "`cp` 指令用于复制文件，添加 `-r` 选项可递归复制目录。"
+    },
+    {
+      "id": "tf-043",
+      "type": "tf",
+      "topic": "MapReduce",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "Hadoop 下使用 MapReduce。用户只要继承 MapReduceBase，提供分别实现 Map 和 Reduce 的两个类，并注册 Job 即可自动分布式运行。",
+      "answer": true,
+      "answerLabel": "√",
+      "explanation": "在 Hadoop 1.x 旧版 MapReduce API 中，用户继承 `MapReduceBase` 并实现 Mapper/Reducer 接口、配置提交 Job 即可分布式运行。"
+    },
+    {
+      "id": "tf-044",
+      "type": "tf",
+      "topic": "HBase",
+      "days": [
+        "D1",
+        "D2"
+      ],
+      "stem": "MapReduce 程序可以直接读取 HBase 内存储的数据内容。",
+      "answer": true,
+      "answerLabel": "√",
+      "explanation": "HBase 提供了 `TableInputFormat`、`TableMapper` 等内置集成类，MapReduce 程序可直接读取和写入 HBase 表中数据。"
+    },
+    {
+      "id": "tf-045",
+      "type": "tf",
+      "topic": "Hive与数据仓库",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "当采用 MapRedue 作为 Hive 的执行引擎时，用 HiveQL 语句编写的处理逻辑，最终都要转化为 MapReduce 任务来运行。",
+      "answer": true,
+      "answerLabel": "√",
+      "explanation": "当 Hive 配置使用 MapReduce 作为底层执行引擎时，HiveQL 会经编译器解析、优化并转化为相应的 MapReduce 作业执行。"
+    },
+    {
+      "id": "tf-046",
+      "type": "tf",
+      "topic": "NoSQL与分布式数据库",
+      "days": [
+        "D1",
+        "D2"
+      ],
+      "stem": "NoSQL 是关系型数据库。",
+      "answer": false,
+      "answerLabel": "×",
+      "explanation": "NoSQL（Not Only SQL）泛指非关系型数据库，而非关系型数据库。"
+    },
+    {
+      "id": "tf-047",
+      "type": "tf",
+      "topic": "NoSQL与分布式数据库",
+      "days": [
+        "D1"
+      ],
+      "stem": "非关系型数据库采用的是动态结构存储数据。",
+      "answer": true,
+      "answerLabel": "√",
+      "explanation": "非关系型数据库通常无固定表结构（Schema-less），支持按动态灵活结构存储异构数据。"
+    },
+    {
+      "id": "tf-048",
+      "type": "tf",
+      "topic": "NoSQL与分布式数据库",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "分布式数据库不具有高可扩展性，不能够动态地增添存储节点以实现存储容量的线性扩展。",
+      "answer": false,
+      "answerLabel": "×",
+      "explanation": "高可扩展性恰恰是分布式数据库的核心优势，支持动态横向增加存储节点实现容量的线性扩展。"
+    },
+    {
+      "id": "tf-049",
+      "type": "tf",
+      "topic": "NoSQL与分布式数据库",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "stem": "CAP 理论的核心思想是即使无法保证系统的强一致性。",
+      "answer": false,
+      "answerLabel": "×",
+      "explanation": "“即使无法做到强一致性，也可采用适当方式达到最终一致性”是 BASE 理论的核心思想，而非 CAP 理论。"
+    },
+    {
+      "id": "tf-050",
+      "type": "tf",
+      "topic": "NoSQL与分布式数据库",
+      "days": [
+        "D1",
+        "D2"
+      ],
+      "stem": "MongoDB 是一种图数据库，由 C++ 语言编写的，其数据类型类似于 JSON 对象。",
+      "answer": false,
+      "answerLabel": "×",
+      "explanation": "MongoDB 是由 C++ 编写的“文档型”数据库（数据格式为类 JSON 的 BSON），并非图数据库。"
+    },
+    {
+      "id": "tf-051",
+      "type": "tf",
+      "topic": "NoSQL与分布式数据库",
+      "days": [
+        "D1",
+        "D3"
+      ],
+      "stem": "MongoDB 是 NoSQL 数据库中最像关系数据库的一种，其采用基于数据表的存储。",
+      "answer": false,
+      "answerLabel": "×",
+      "explanation": "MongoDB 虽在查询理念上最接近关系数据库，但其底层采用“集合（Collection）—文档（Document）”模型，而非关系数据表。"
+    },
+    {
+      "id": "tf-052",
+      "type": "tf",
+      "topic": "HDFS",
+      "days": [
+        "D2",
+        "D3"
+      ],
+      "stem": "目前得到广泛应用的分布式文件系统主要包括 GFS 和 HDFS。",
+      "answer": true,
+      "answerLabel": "√",
+      "explanation": "Google 的 GFS 与开源的 Hadoop HDFS 是目前大数据领域最具代表性、应用最广泛的分布式文件系统。"
+    },
+    {
+      "id": "tf-053",
+      "type": "tf",
+      "topic": "HDFS",
+      "days": [
+        "D2"
+      ],
+      "stem": "HDFS 适合低延迟的数据访问、可以高效地存储大量小文件、支持多用户写入以及任意修改文件。",
+      "answer": false,
+      "answerLabel": "×",
+      "explanation": "表述与事实完全相反：低延迟访问、海量小文件存储、多用户并发写及随机修改正是 HDFS 的主要局限。"
+    },
+    {
+      "id": "tf-054",
+      "type": "tf",
+      "topic": "HDFS",
+      "days": [
+        "D2",
+        "D3"
+      ],
+      "stem": "HDFS 使用抽象块而非整个文件作为存储单元，可简化存储子系统，固定的块大小可方便元数据和文件数据块内容的分开存储。",
+      "answer": true,
+      "answerLabel": "√",
+      "explanation": "抽象固定块大小简化了存储容量计算与副本管理，并便于将元数据（NameNode）与数据块（DataNode）分离存储。"
+    },
+    {
+      "id": "tf-055",
+      "type": "tf",
+      "topic": "HDFS",
+      "days": [
+        "D2",
+        "D3"
+      ],
+      "stem": "HDFS 是分布式文件系统，其命名空间包括块、目录和文件。",
+      "answer": true,
+      "answerLabel": "√",
+      "explanation": "HDFS 命名空间由目录、文件及数据块映射共同构成，描述准确。"
+    },
+    {
+      "id": "tf-056",
+      "type": "tf",
+      "topic": "HDFS",
+      "days": [
+        "D2",
+        "D3"
+      ],
+      "stem": "Secondary NameNode 就是 NameNode 出现问题时的备用节点。",
+      "answer": false,
+      "answerLabel": "×",
+      "explanation": "教材第 8 章（P157）原文：“虽然 HDFS 1.0 中存在一个第二名称节点，但是第二名称节点并不是名称节点的备用节点”，它不能提供热备份自动切换。"
+    },
+    {
+      "id": "tf-057",
+      "type": "tf",
+      "topic": "HDFS",
+      "days": [
+        "D2",
+        "D3"
+      ],
+      "stem": "大规模 Hadoop 集群节点分布在不同的机架上，同一机架上节点往往通过同一网络交换机连接，在网络带宽方面比跨机架通信有较大优势；但若某一文件数据块同时存储在同一机架上，可能由于电力或网络故障，导致文件不可用。",
+      "answer": true,
+      "answerLabel": "√",
+      "explanation": "同机架带宽高但存在单机架断电/交换机单点故障风险，这正是 HDFS 引入机架感知副本放置策略的原因。"
+    },
+    {
+      "id": "tf-058",
+      "type": "tf",
+      "topic": "HBase",
+      "days": [
+        "D2",
+        "D3"
+      ],
+      "stem": "HBase 对于空（NULL）的列，不需要占用存储空间。",
+      "answer": true,
+      "answerLabel": "√",
+      "explanation": "HBase 是面向列的稀疏表存储，未赋值的空列不占用任何物理存储空间。"
+    },
+    {
+      "id": "tf-059",
+      "type": "tf",
+      "topic": "Hadoop与YARN",
+      "days": [
+        "D2"
+      ],
+      "stem": "ZooKeeper 的目标就是封装好复杂易出错的关键服务，将简单易用的接口和性能高效、功能稳定的系统提供给用户。",
+      "answer": true,
+      "answerLabel": "√",
+      "explanation": "ZooKeeper 官方与教材核心设计目标原话，表述正确。"
+    },
+    {
+      "id": "tf-060",
+      "type": "tf",
+      "topic": "大数据概述",
+      "days": [
+        "D2",
+        "D3"
+      ],
+      "stem": "大数据是需要新处理模式才能具有更强的决策力、洞察发现力和流程优化能力来适应海量、高增长率和多样化的信息资产。",
+      "answer": true,
+      "answerLabel": "√",
+      "explanation": "国际权威机构 Gartner 对大数据的经典定义原话，表述正确。"
+    },
+    {
+      "id": "tf-061",
+      "type": "tf",
+      "topic": "大数据概述",
+      "days": [
+        "D2",
+        "D3"
+      ],
+      "stem": "在数据处理方面，有一个著名的“一秒定律”，即要在秒级时间范围内给出分析结果，超出这个时间，数据就失去价值。",
+      "answer": true,
+      "answerLabel": "√",
+      "explanation": "教材原话：大数据处理时效性强，遵循“一秒定律”，强调在秒级内返回有效分析结果。"
+    },
+    {
+      "id": "tf-062",
+      "type": "tf",
+      "topic": "大数据概述",
+      "days": [
+        "D2",
+        "D3"
+      ],
+      "stem": "大数据分析是大公司或是科技大厂的专利。",
+      "answer": false,
+      "answerLabel": "×",
+      "explanation": "借助开源生态与云端大数据服务，中小微企业、科研机构乃至个人均可低成本开展大数据分析。"
+    },
+    {
+      "id": "tf-063",
+      "type": "tf",
+      "topic": "大数据概述",
+      "days": [
+        "D2"
+      ],
+      "stem": "因为对原始数据的分析是在大规模水平上进行的，因此，大数据对不同的社会群体不会厚此薄彼，避免了基于群体的歧视。",
+      "answer": false,
+      "answerLabel": "×",
+      "explanation": "原始数据可能隐含历史偏见与采集不均，若缺乏伦理治理与算法纠偏，大数据反而可能固化或放大群体歧视。"
+    },
+    {
+      "id": "tf-064",
+      "type": "tf",
+      "topic": "大数据概述",
+      "days": [
+        "D2",
+        "D3"
+      ],
+      "stem": "我国的大数据产业政策一直在有序推进，工业和信息化部在 2017 年 1 月正式印发了《大数据产业发展规划》。",
+      "answer": true,
+      "answerLabel": "√",
+      "explanation": "工信部于 2017 年 1 月正式印发《大数据产业发展规划（2016—2020年）》，表述准确。"
+    },
+    {
+      "id": "tf-065",
+      "type": "tf",
+      "topic": "MapReduce",
+      "days": [
+        "D2"
+      ],
+      "stem": "在 MapReduce 工作流程中，所有的数据交换都是通过 MapReduce 框架自身去实现的。",
+      "answer": true,
+      "answerLabel": "√",
+      "explanation": "MapReduce 屏蔽底层网络通信，所有中间结果传输与分组交换均由框架自身的 Shuffle 阶段完成。"
+    },
+    {
+      "id": "tf-066",
+      "type": "tf",
+      "topic": "NoSQL与分布式数据库",
+      "days": [
+        "D2",
+        "D3"
+      ],
+      "stem": "Neo4j 是常见的文档型数据库。",
+      "answer": false,
+      "answerLabel": "×",
+      "explanation": "Neo4j 是最著名的图数据库（Graph Database），而非文档型数据库。"
+    },
+    {
+      "id": "tf-067",
+      "type": "tf",
+      "topic": "HDFS",
+      "days": [
+        "D3"
+      ],
+      "stem": "在 HDFS 中，一个文件被分成了一个或者多个数据块，并存储在一组 DataNode 上，DataNode 节点可分布在不同的机架。",
+      "answer": true,
+      "answerLabel": "√",
+      "explanation": "教材第 3 章（P53、P55）指出，HDFS 将文件切分为若干数据块分布存储于多台 DataNode 上，且副本按机架感知策略分布于不同机架。"
+    },
+    {
+      "id": "tf-068",
+      "type": "tf",
+      "topic": "HDFS",
+      "days": [
+        "D3"
+      ],
+      "stem": "HDFS 的 NameNode 保存了一个文件包括哪些数据块，分布在哪些数据节点上，这些信息也存储在硬盘上。",
+      "answer": false,
+      "answerLabel": "×",
+      "explanation": "教材第 3 章（P50）原文：“名称节点记录了每个文件中各个块所在的数据节点的位置信息，但是并不持久化地存储这些信息，而是在系统每次启动时扫描所有数据节点并重构。”"
+    },
+    {
+      "id": "tf-069",
+      "type": "tf",
+      "topic": "HBase",
+      "days": [
+        "D3"
+      ],
+      "stem": "HBase 提供了对大规模数据的随机、实时读写访问。",
+      "answer": true,
+      "answerLabel": "√",
+      "explanation": "教材第 2 章（P32）与第 4 章指出，HBase 是面向列的可伸缩分布式数据库，擅长提供对大规模海量数据的随机、实时读写访问。"
+    },
+    {
+      "id": "tf-070",
+      "type": "tf",
+      "topic": "MapReduce",
+      "days": [
+        "D3"
+      ],
+      "stem": "YARN 的目标就是实现“一个集群，多个框架”。",
+      "answer": true,
+      "answerLabel": "√",
+      "explanation": "YARN 将集群资源管理与计算框架解耦，核心设计目标即实现“一个集群，多个框架”，支持 MapReduce、Spark、Flink 等多种框架共享同一集群。"
+    },
+    {
+      "id": "tf-071",
+      "type": "tf",
+      "topic": "Hadoop与YARN",
+      "days": [
+        "D3"
+      ],
+      "stem": "Zookeeper 是针对谷歌 Chubby 的开源实现，主要用于协调数据处理。",
+      "answer": true,
+      "answerLabel": "√",
+      "explanation": "教材第 2 章（P33）原文：“ZooKeeper 是针对谷歌 Chubby 的一个开源实现，是高效和可靠的协同工作系统”，用于协调分布式集群数据处理与服务管理。"
+    },
+    {
+      "id": "tf-072",
+      "type": "tf",
+      "topic": "Hadoop与YARN",
+      "days": [
+        "D3"
+      ],
+      "stem": "如果 YARN 集群中只有 Dafault、QueuA 和 QueueB 子队列，那么允许将他们的容量分别设置为 60%、25% 和 22%。",
+      "answer": false,
+      "answerLabel": "×",
+      "explanation": "YARN 容量调度器要求同一父队列下所有子队列的容量百分比之和必须等于 100%，而 60% + 25% + 22% = 107% > 100%，配置非法。"
+    },
+    {
+      "id": "tf-073",
+      "type": "tf",
+      "topic": "大数据概述",
+      "days": [
+        "D3"
+      ],
+      "stem": "大数据思维认为海量数据结合复杂算法在应用中更加有效。",
+      "answer": false,
+      "answerLabel": "×",
+      "explanation": "《大数据时代》核心观点指出：“海量数据结合简单算法比少量数据结合复杂算法更有效”，而非追求海量数据结合复杂算法。"
+    },
+    {
+      "id": "tf-074",
+      "type": "tf",
+      "topic": "MapReduce",
+      "days": [
+        "D3"
+      ],
+      "stem": "MapReduce 的 input split 一定是一个 block。",
+      "answer": false,
+      "answerLabel": "×",
+      "explanation": "InputSplit 是 MapReduce 的逻辑分片（教材 P134），Block 是 HDFS 的物理数据块；默认情况下大小相近，但一个 InputSplit 可根据切分策略跨越多个 Block 或小于一个 Block，并非一定相等。"
+    },
+    {
+      "id": "cf-001",
+      "type": "code",
+      "topic": "HDFS",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "name": "HDFS 目录创建（CreateDir）",
+      "stem": "HDFS 编程，在 my_pro 项目下 src/main/java 目录中新建名为 CreateDir 的类，实现目录的创建，将以下实验的 Java 代码补充完整：",
+      "code": "import org.apache.hadoop.conf.Configuration;\nimport org.apache.hadoop.fs.FileSystem;\nimport org.apache.hadoop.fs.Path;\nimport java.util.Scanner;\nimport java.net.URI;\n\npublic class CreateDir {\n    public static void main(String[] args) {\n        try {\n            Scanner sc = new Scanner(System.in);\n            String dirPath = '____'+sc.next();\n            FileSystem fs = FileSystem.get(new URI(\"hdfs://100.65.0.2:____\"), new Configuration());\n            Path hdfsPath = new Path(____);\n            if(fs.____(hdfsPath)){\n                ____.out.println(\"Directory \"+ dirPath +\" has been created successfully!\");\n            }\n        }catch(Exception e) {\n            e.printStackTrace();\n        }\n    }\n}",
+      "blanks": [
+        "/",
+        "9000",
+        "dirPath",
+        "mkdirs",
+        "System"
+      ],
+      "acceptedBlanks": [
+        [
+          "/"
+        ],
+        [
+          "9000"
+        ],
+        [
+          "dirPath"
+        ],
+        [
+          "mkdirs",
+          "mkdirs()"
+        ],
+        [
+          "System"
+        ]
+      ],
+      "details": [
+        "（1）`/`：与用户输入目录名拼接成以 HDFS 根目录 `/` 开头的绝对路径。",
+        "（2）`9000`：Hadoop HDFS NameNode 默认 RPC 端口为 `9000`。",
+        "（3）`dirPath`：将拼接好的目录路径字符串传入 `new Path(dirPath)`。",
+        "（4）`mkdirs`：调用 `FileSystem.mkdirs(hdfsPath)` 在 HDFS 上创建目录。",
+        "（5）`System`：通过 Java 标准输出 `System.out.println(...)` 打印成功提示。"
+      ]
+    },
+    {
+      "id": "cf-002",
+      "type": "code",
+      "topic": "HDFS",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "name": "HDFS 文件读取（ReadFile）",
+      "stem": "HDFS 编程，在 my_pro 项目下 src/main/java 目录中新建名为 ReadFile 的类，实现文件内容的读取，将以下实验的 Java 代码补充完整：",
+      "code": "import org.apache.hadoop.conf.Configuration;\nimport org.apache.hadoop.fs.FSDataInputStream;\nimport org.apache.hadoop.fs.FSDataOutputStream;\nimport org.apache.hadoop.fs.FileSystem;\nimport org.apache.hadoop.fs.Path;\n\nimport java.net.URI;\nimport java.util.Scanner;\n\npublic class ReadFile {\n    public static void main(String[] args) {\n        try {\n            Scanner sc = new Scanner(System.in);\n            String filePath = '/'+sc.____();\n            FileSystem fs = FileSystem.____(new URI(\"hdfs://master:9000\"), new Configuration());\n\n            Path srcPath = new Path(____);\n            FSDataInputStream is = fs.____(srcPath);\n            while(true) {\n                String line = is.____();\n                if(line == null) {\n                    break;\n                }\n                System.out.println(line);\n            }\n            is.close();\n        }catch(Exception e) {\n            e.printStackTrace();\n        }\n    }\n}",
+      "blanks": [
+        "next",
+        "get",
+        "filePath",
+        "open",
+        "readLine"
+      ],
+      "acceptedBlanks": [
+        [
+          "next"
+        ],
+        [
+          "get"
+        ],
+        [
+          "filePath"
+        ],
+        [
+          "open"
+        ],
+        [
+          "readLine"
+        ]
+      ],
+      "details": [
+        "（1）`next`：调用 `sc.next()` 从标准输入读取文件名字符串。",
+        "（2）`get`：通过静态方法 `FileSystem.get(URI, Configuration)` 获取 HDFS 客户端实例。",
+        "（3）`filePath`：将待读取路径变量 `filePath` 封装为 `Path` 对象。",
+        "（4）`open`：调用 `fs.open(srcPath)` 打开文件并返回 `FSDataInputStream` 输入流。",
+        "（5）`readLine`：调用 `is.readLine()` 逐行读取内容，读至文件尾返回 `null` 时结束循环。"
+      ]
+    },
+    {
+      "id": "cf-003",
+      "type": "code",
+      "topic": "HDFS",
+      "days": [
+        "D2"
+      ],
+      "name": "HDFS 目录删除（DeleteDir）",
+      "stem": "HDFS 编程，在 my_pro 项目下 src/main/java 目录中新建名为 DeleteDir 的类，实现目录的删除，将以下实验的 Java 代码补充完整：",
+      "code": "import org.apache.hadoop.conf.Configuration;\nimport org.apache.hadoop.fs.FileSystem;\nimport org.apache.hadoop.fs.Path;\nimport java.net.URI;\nimport java.util.Scanner;\n\npublic class ____ {\n    public static void main(String[] args) {\n        try {\n            Scanner sc = new Scanner(System.in);\n            String dirPath = '/'+____.next();\n            FileSystem fs = FileSystem.get(new URI(\"hdfs://100.65.0.2:____\"), new Configuration());\n            Path hdfsPath = new Path(____);\n            if(fs.____(hdfsPath,true)){\n                System.out.println(\"Directory \"+ dirPath +\" has been deleted successfully!\");\n            }\n        }catch(Exception e) {\n            e.printStackTrace();\n        }\n    }\n}",
+      "blanks": [
+        "DeleteDir",
+        "sc",
+        "9000",
+        "dirPath",
+        "delete"
+      ],
+      "acceptedBlanks": [
+        [
+          "DeleteDir"
+        ],
+        [
+          "sc"
+        ],
+        [
+          "9000"
+        ],
+        [
+          "dirPath"
+        ],
+        [
+          "delete",
+          "delete()"
+        ]
+      ],
+      "details": [
+        "（1）`DeleteDir`：按题目要求新建的公有类名须为 `DeleteDir`。",
+        "（2）`sc`：调用前一行创建的 `Scanner` 对象 `sc.next()` 读取用户输入的待删除目录名。",
+        "（3）`9000`：Hadoop HDFS NameNode 默认 RPC 端口为 `9000`。",
+        "（4）`dirPath`：将目标目录路径字符串传入 `new Path(dirPath)`。",
+        "（5）`delete`：调用 `fs.delete(hdfsPath, true)` 递归删除指定目录及其子内容（第二参数 `true` 表示递归删除）。"
+      ]
+    },
+    {
+      "id": "cf-004",
+      "type": "code",
+      "topic": "MapReduce",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "name": "MapReduce 词频统计（WordCount）",
+      "stem": "MapReduce 编程，在 WordCount 项目下 src/main/java 目录中分别新建名为 Map，Reduce，Runner 的类，实现文件的词频统计，将以下实验的 Java 代码补充完整：",
+      "code": "//Map类\nimport java.io.IOException;\nimport org.apache.commons.lang.StringUtils;\nimport org.apache.hadoop.io.LongWritable;\nimport org.apache.hadoop.io.Text;\nimport org.apache.hadoop.mapreduce.Mapper;\n\npublic class Map extends Mapper<LongWritable,Text,Text,LongWritable> {\n    @Override\n    protected void map(LongWritable key, Text value,Context context) throws IOException,InterruptedException{\n        String str = value.____;\n        //切分单词，空格隔开\n        String[] words = StringUtils.____(str,\" \");\n        //遍历这个单词数组，输出为key-value的格式，将单词发送给reduce\n        for(String word : words){\n            //输出的key是Text类型的，value是LongWritable类型的\n            context.____(new Text(word), new LongWritable(1)); //(1)\n        }\n    }\n}\n\n//Reduce类\nimport java.io.IOException;\nimport org.apache.hadoop.io.LongWritable;\nimport org.apache.hadoop.io.Text;\nimport org.apache.hadoop.mapreduce.Reducer;\n\npublic class Reduce extends Reducer<Text,LongWritable,Text,LongWritable> {\n    @Override\n    protected void reduce(Text key, Iterable<LongWritable> values,Context context) throws IOException,InterruptedException{\n        //将value进行累加操作，进行计数\n        long count=0;\n        //遍历value的list，进行累加求和\n        for(____ value : values){\n            count += value.____;\n        }\n        //输出这一个单词的统计结果\n        //输出放到hdfs的某一个目录上面，输入也是在hdfs的某一个目录\n        context....(key,new LongWritable(count)); //同（1）\n    }\n}\n\n//Runner类\n....",
+      "blanks": [
+        "toString()",
+        "split",
+        "write",
+        "LongWritable",
+        "get()"
+      ],
+      "acceptedBlanks": [
+        [
+          "toString()",
+          "toString"
+        ],
+        [
+          "split"
+        ],
+        [
+          "write"
+        ],
+        [
+          "LongWritable"
+        ],
+        [
+          "get()",
+          "get"
+        ]
+      ],
+      "details": [
+        "（1）`toString()`：将 Hadoop `Text` 类型行数据 `value` 转为 Java `String`。",
+        "（2）`split`：调用 `StringUtils.split(str, \" \")` 按空格切分单词。",
+        "（3）`write`：调用 `context.write(new Text(word), new LongWritable(1))` 输出中间键值对。",
+        "（4）`LongWritable`：增强 `for` 循环遍历 `Iterable<LongWritable> values` 的元素类型。",
+        "（5）`get()`：调用 `value.get()` 提取 `LongWritable` 中的 `long` 数值进行累加。"
+      ]
+    },
+    {
+      "id": "cf-005",
+      "type": "code",
+      "topic": "MapReduce",
+      "days": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "name": "MapReduce 倒排索引（Inverted）",
+      "stem": "MapReduce 编程，在 Inverted 项目下 src/main/java 目录中分别新建名为 Map，Reduce，Combine，Runner 的类，实现定位单词出现的文件以及词频，将以下实验的 Java 代码补充完整：",
+      "code": "//Map类\nimport java.io.*;\nimport java.util.StringTokenizer;\nimport org.apache.hadoop.io.*;\nimport org.apache.hadoop.mapreduce.Mapper;\nimport org.apache.hadoop.mapreduce.lib.input.FileSplit;\n\npublic class Map extends Mapper<Object,Text,Text,Text> {\n    //声明输出的key,value遍历的文件路径变量\n    private Text keyInfo = new Text();\n    private Text valueInfo = new Text();\n    private FileSplit split;\n    //重写map函数\n    @Override\n    protected void map(Object key, Text value,Context context) throws IOException,InterruptedException{\n        //获取当前任务分割的单词所在的文件路径\n        split = (FileSplit)context.____;\n        //声明StringTokenizer变量，用于分割单词\n        StringTokenizer itr = new StringTokenizer(value.____);\n        while(itr.hasMoreTokens()){\n            //key值设定为\"单词+文件名\"\n            keyInfo.set(itr.nextToken()+\" \"+split.getPath().____.toString());\n            //value值设定为字符\"1\"\n            valueInfo.set(\"1\");\n            context.write(keyInfo,valueInfo);\n        }\n    }\n}\n\n//Combine类\nimport java.io.*;\nimport org.apache.hadoop.io.*;\nimport org.apache.hadoop.mapreduce.Reducer;\n\npublic class Map extends Reducer<Text,Text,Text,Text> {\n    //声明输出的value变量\n    private Text info = new Text();\n\n    public void reduce(Text key,Iterable<Text>values,Context context) throws IOException,InterruptedException{\n        //声明计数变量sum并初始化为0，统计一个文件中每一个单词的出现次数\n        int sum = 0;\n        for(Text valur:values){\n            sum += Integer.____(value.toString());\n        }\n        //将从Map函数传过来的key值分割成单词和文件名保存在str中\n        String recore = key.toString();\n        String[] str = record.____(\" \");\n        //新的key值设为单词，value设为\"文件名+词频\"\n        key.set(str[0]);\n        info.set(str[1]+\":\"+sum);\n        context.write(key,info);\n    }\n}\n\n//Reduce类\n....\n//Runner类\n....",
+      "blanks": [
+        "getInputSplit()",
+        "toString()",
+        "getName()",
+        "parseInt",
+        "split"
+      ],
+      "acceptedBlanks": [
+        [
+          "getInputSplit()",
+          "getInputSplit"
+        ],
+        [
+          "toString()",
+          "toString"
+        ],
+        [
+          "getName()",
+          "getName"
+        ],
+        [
+          "parseInt"
+        ],
+        [
+          "split"
+        ]
+      ],
+      "details": [
+        "（1）`getInputSplit()`：通过 `context.getInputSplit()` 获取当前输入分片并强转为 `FileSplit`。",
+        "（2）`toString()`：将 `Text` 类型输入行转为 `String` 传入 `StringTokenizer` 分词。",
+        "（3）`getName()`：通过 `split.getPath().getName()` 获取当前文件名，拼成 `\"单词 文件名\"` 复合键。",
+        "（4）`parseInt`：调用 `Integer.parseInt(value.toString())` 将字符串计数值解析为整型累加（原题 `valur` 为代码笔误）。",
+        "（5）`split`：调用 `record.split(\" \")` 按空格拆分为单词与文件名（原题 `recore` 为代码笔误）。"
+      ]
+    },
+    {
+      "id": "cf-006",
+      "type": "code",
+      "topic": "HDFS",
+      "days": [
+        "D3"
+      ],
+      "name": "HDFS 文件写入（WriteFile）",
+      "stem": "HDFS 编程，在 my_pro 项目下 src/main/java 目录中新建名为 WriteFile 的类，实现文件的写入，将以下实验的 Java 代码补充完整：",
+      "code": "import org.apache.hadoop.conf.Configuration;\nimport org.apache.hadoop.fs.FSDataOutputStream;\nimport org.apache.hadoop.fs.FileSystem;\nimport org.apache.hadoop.fs.Path;\nimport java.util.Scanner;\nimport java.net.URI;\n\npublic class WriteFile {\n    public static void main(String[] args) {\n        try {\n            Scanner sc = new Scanner(System.in);\n            String filePath = '/'+sc.next();\n            FileSystem fs = FileSystem.get(new URI(\"hdfs://master:9000\"), new Configuration());\n            Path srcPath = new Path(____);\n            FSDataOutputStream os = fs.____(srcPath,true,1024,(short)1,(long)(1<<26));\n            String str = \"Hello,this is a sentence that should be written into the file.\\n\";\n            os.write(str.____); //(1)\n            os.flush;\n            os.____;  //(2)\n\n            os = fs.____(srcPath);\n            str = \"Hello,this is another sentence that should be written into the file.\\n\";\n            os.write(...);//同(1)\n            os.flush();\n            os....;//同(2)\n        }catch(Exception e) {\n            e.printStackTrace();\n        }\n    }\n}",
+      "blanks": [
+        "filePath",
+        "create",
+        "getBytes()",
+        "close()",
+        "append"
+      ],
+      "acceptedBlanks": [
+        [
+          "filePath"
+        ],
+        [
+          "create"
+        ],
+        [
+          "getBytes()",
+          "getBytes"
+        ],
+        [
+          "close()",
+          "close"
+        ],
+        [
+          "append"
+        ]
+      ],
+      "details": [
+        "（1）`filePath`：将前面拼接好的目标 HDFS 文件路径字符串变量传入 `new Path(filePath)`。",
+        "（2）`create`：调用 `fs.create(Path, overwrite, bufferSize, replication, blockSize)` 在 HDFS 创建新文件并返回输出流。",
+        "（3）`getBytes()`：`FSDataOutputStream.write(byte[])` 接收字节数组，故调用 `str.getBytes()` 将字符串转为字节数组写入。",
+        "（4）`close()`：调用 `os.close()` 关闭当前文件输出流并释放资源，以便后续追加打开。",
+        "（5）`append`：调用 `fs.append(srcPath)` 以追加模式打开已有 HDFS 文件，继续在文件末尾写入第二段文本。"
+      ]
+    }
+  ]
+}
