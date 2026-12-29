@@ -135,8 +135,9 @@ function matchesBatch(q, batch, stats) {
   if (batch === "D2") return q.days.includes("D2");
   if (batch === "D3") return q.days.includes("D3");
   if (batch === "D4") return q.days.includes("D4");
-  if (batch === "D4NEW") return q.days.length === 1 && q.days[0] === "D4";
-  if (batch === "HOT3") return q.days.length >= 3;
+  if (batch === "D5") return q.days.includes("D5");
+  if (batch === "D5NEW") return q.days.length === 1 && q.days[0] === "D5";
+  if (batch === "HOT4") return q.days.length >= 4;
   if (batch === "UNSEEN") return !stats[q.id];
   return true;
 }
@@ -608,8 +609,9 @@ function renderHome() {
     { id: "D2", label: "D2" },
     { id: "D3", label: "D3" },
     { id: "D4", label: "D4" },
-    { id: "D4NEW", label: "D4 新增" },
-    { id: "HOT3", label: "高频必考" },
+    { id: "D5", label: "D5" },
+    { id: "D5NEW", label: "D5 新增" },
+    { id: "HOT4", label: "高频必考(≥4天)" },
     { id: "UNSEEN", label: "未做" },
   ];
 
@@ -965,9 +967,9 @@ function renderWorkspaceQuestion(q, globalIdx, displayNum) {
   const isFlagged = !!s.flags[q.id];
   const isBookmarked = bookmarks.has(q.id);
   const daysBadge =
-    q.days.length >= 4
-      ? `<span class="q-tag is-hot">4天全考</span>`
-      : q.days.length >= 3
+    q.days.length >= 5
+      ? `<span class="q-tag is-hot">5天全考</span>`
+      : q.days.length >= 4
         ? `<span class="q-tag is-hot">高频(${q.days.length}天)</span>`
         : `<span class="q-tag">${q.days.join(" / ")}</span>`;
 
